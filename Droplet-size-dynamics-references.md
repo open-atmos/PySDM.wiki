@@ -16,8 +16,10 @@
 - [Kostinski 2009 (Environ. Res. Lett. 4)](http://doi.org/10.1088/1748-9326/4/1/015005)
 - [Arabas & Pawlowska 2011 (Geosci. Model. Dev. 4)](http://doi.org/10.5194/gmd-4-15-2011)
 - [Baumgartner & Spichtinger 2018 (Theor. Comput. Fluid Dyn. 32(1))](http://doi.org/10.1007/s00162-017-0437-x)
+
 ### supersaturation fluctuations, stochastic condensation:
 - [Clark & Hall 1979 (J. Atmos. Sci. 36(3))](http://doi.org/10.1175/1520-0469%281979%29036<0470:ANEOSC>2.0.CO;2)
+- [Srivastava 1989 (J. Atmos. Sci. 46(7))](http://doi.org/10.1175/1520-0469%281989%29046<0869%3AGOCDBC>2.0.CO%3B2)
 - [Khvorostyanov & Curry 1999 (J. Atmos. Sci. 56(23))](http://dx.doi.org/10.1175/1520-0469%281999%29056%3C3997:TTTOSC%3E2.0.CO;2)
 - [Jeffery et al. 2007 (J. Atmos. Sci. 64(11))](https://doi.org/10.1175/2006JAS2147.1)
 - [Siewert et al. 2017 (J. Fluid Mech. 810)](https://doi.org/10.1017/jfm.2016.712)
