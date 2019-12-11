@@ -51,6 +51,7 @@
 - [Flossmann & Wobrock 2019 (Atmosphere 10(9))](https://doi.org/10.3390/atmos10090520)
 
 ### condensation/evaporation vs. droplet charge:
+- [Hogg 1931 (Nature)](http://doi.org/10.1038/128908b0)
 - [Takahashi 1973 (J. Atmos. Sci. 30(2))](https://doi.org/10.1175/1520-0469%281973%29030%3C0249:EOCAEL%3E2.0.CO;2)
 - [Harrison & Carlslaw 2003 (Rev. Geophys.)](http://doi.org/10.1029/2002RG000114)
 - [Harrison & Ambaum 2008 (Proc. Royal Soc. A)](http://doi.org/10.1098/rspa.2008.0009)
