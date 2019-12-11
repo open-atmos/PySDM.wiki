@@ -1,3 +1,19 @@
+### early works:
+- Coulier 1875
+- Maxwell 1877
+- Aitken 1880
+- [Rudzki 1917 ("Zasady Meteorologii")](http://pbc.gda.pl/dlibra/docmetadata?id=18434)
+- [Köhler 1921](http://www.ngfweb.no/docs/NGF_GP_Vol02_no1.pdf) cited by: [Google Scholar](https://scholar.google.com/scholar?cites=9461053034601733090)
+- [Houghton 1932 (J. Appl. Phys.)](http://doi.org/10.1063/1.1745072)
+- [Bennett 1934 (QJRMS 60)](http://doi.org/10.1002/qj.49706025303)
+- [Köhler 1936 (T.  Faraday  Soc. 32)](http://doi.org/10.1039/TF9363201152)
+- Langmuir 1944
+- [Howell 1949](http://doi.org/10.1175/1520-0469%281949%29006<0134:TGOCDI>2.0.CO;2)
+- [Kraus & Smith 1949 (Aust. J. Sci. Res.)](http://doi.org/10.1071/CH9490376)
+- [Tsuji 1950 (J. Meteorol. Soc. Jpn Ser. II 28)](https://doi.org/10.2151/jmsj1923.28.4_122)
+- [Squires 1952 (Aust. J. Sci. Res)](http://doi.org/10.1071/CH9520059)
+- [Twomey 1959 (Pure Appl. Geophys.)](http://doi.org/10.1007/BF01993560)
+
 ### droplet heat budget, droplet temperatures:
 - [Young 1974 (J. Atmos. Sci. 31)](http://doi.org/10.1175/1520-0469%281974%29031<1735%3AANSOWO>2.0.CO%3B2)
 - [Loyalka & Park 1988 (J. Colloid Int. Surf. 125(2))](https://doi.org/10.1016/0021-9797%2888%2990038-0)
