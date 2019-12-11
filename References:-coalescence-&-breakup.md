@@ -14,6 +14,10 @@
 - [Scott 1968 (J. Atmos. Sci. 25)](http://doi.org/10.1175/1520-0469%281968%29025<0054%3AASOCDC>2.0.CO%3B2)
 - [Hansen 2018 (Chapter 8 in "Statistical Physics of Nanoparticles in the Gas Phase")](http://doi.org/10.1007/978-3-319-90062-9_8)
 
+### breakup:
+- [Provata & Nicolis 1994 (J. Stat. Phys. 74)](http://doi.org/10.1007/BF02186807)
+- [Szakáll & Urbich 2018 (Atmos. Res. 213)](http://doi.org/10.1016/j.atmosres.2018.05.007)
+
 ### collisional activation:
 - [Hoffmann 2017 (Atmos. Chem. Phys. (17))](http://doi.org/10.5194/acp-17-8343-2017)
 
