@@ -17,3 +17,6 @@
 ### collisional activation:
 - [Hoffmann 2017 (Atmos. Chem. Phys. (17))](http://doi.org/10.5194/acp-17-8343-2017)
 
+### collisional processing of CCN:
+- [Jaruga & Pawlowska 2018 (Geosci. Model. Dev.)](http://doi.org/10.5194/gmd-11-3623-2018)
+  cited by: [Google Scolar](https://scholar.google.com/scholar?cites=16299704842573229645)
