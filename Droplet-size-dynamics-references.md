@@ -8,6 +8,14 @@
 - [Man et al. 2010 (SIAM J. Sci. Comput.)](http://doi.org/10.1137/09075679X)
 
 # condensation/evaporation
+### droplet heat budget, droplet temperatures:
+- [Young 1974 (J. Atmos. Sci. 31)](http://doi.org/10.1175/1520-0469%281974%29031<1735%3AANSOWO>2.0.CO%3B2)
+- [Loyalka & Park 1988 (J. Colloid Int. Surf. 125(2))](https://doi.org/10.1016/0021-9797%2888%2990038-0)
+  cited by: [Google Scholar](https://scholar.google.com/scholar?cites=4225729678301466393)
+- [Vesala et al. 1997 (J. Aerosol Sci. 28(4))](http://doi.org/10.1016/S0021-8502%2896%2900461-2)
+- [Kostinski 2009 (Environ. Res. Lett. 4)](http://doi.org/10.1088/1748-9326/4/1/015005)
+- [Arabas & Pawlowska 2011 (Geosci. Model. Dev. 4)](http://doi.org/10.5194/gmd-4-15-2011)
+- [Baumgartner & Spichtinger 2018 (Theor. Comput. Fluid Dyn. 32(1))](http://doi.org/10.1007/s00162-017-0437-x)
 ### supersaturation fluctuations, stochastic condensation:
 - [Clark & Hall 1979 (J. Atmos. Sci. 36(3))](http://doi.org/10.1175/1520-0469%281979%29036<0470:ANEOSC>2.0.CO;2)
 - [Khvorostyanov & Curry 1999 (J. Atmos. Sci. 56(23))](http://dx.doi.org/10.1175/1520-0469%281999%29056%3C3997:TTTOSC%3E2.0.CO;2)
