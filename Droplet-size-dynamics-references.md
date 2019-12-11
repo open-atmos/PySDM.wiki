@@ -21,6 +21,7 @@
 - [Clark & Hall 1979 (J. Atmos. Sci. 36(3))](http://doi.org/10.1175/1520-0469%281979%29036<0470:ANEOSC>2.0.CO;2)
 - [Srivastava 1989 (J. Atmos. Sci. 46(7))](http://doi.org/10.1175/1520-0469%281989%29046<0869%3AGOCDBC>2.0.CO%3B2)
 - [Khvorostyanov & Curry 1999 (J. Atmos. Sci. 56(23))](http://dx.doi.org/10.1175/1520-0469%281999%29056%3C3997:TTTOSC%3E2.0.CO;2)
+- [Hammer et al. 2015](http://doi.org/10.5194/acp-15-10309-2015)
 - [Jeffery et al. 2007 (J. Atmos. Sci. 64(11))](https://doi.org/10.1175/2006JAS2147.1)
 - [Siewert et al. 2017 (J. Fluid Mech. 810)](https://doi.org/10.1017/jfm.2016.712)
 - [Abade and Grabowski 2017 (J. Atmos. Sci. 74(5))](http://doi.org/10.1175%2FJAS-D-17-0043.1)
@@ -31,6 +32,12 @@
 ### Szyszkowski equation:
 - [Szyszkowski 1908](http://doi.org/10.1515/zpch-1908-6425) citated by: [Google Scholar](https://scholar.google.com/scholar?cites=1422557283186114845)
 - [Lowe et al. 2016 (Atmos. Chem. Phys. 16)](http://doi.org/10.5194/acp-16-10941-2016)
+
+### Lagrangian spectrum discretisation issues in condensation/activation:
+- [Kuba & Takeda 1982 (J. Meteorol. Soc. Jpn. II 60(4))](https://doi.org/10.2151/jmsj1965.60.4_978) cited by: [Google Scholar](https://scholar.google.pl/scholar?cites=14638518955619958283)
+- [Kreidenweis et al. 2003 (J. Geophys. Res. 108)](http://doi.org/10.1029/2002JD002697) cited by: [Google Scholar](https://scholar.google.com/scholar?cites=6075280627277188997)
+- [Korhonen et al. 2005 (Atmos. Chem. Phys. 5)](https://doi.org/10.5194/acp-5-2561-2005) cited by: [Google Scholar](https://scholar.google.com/scholar?cites=5294110067455422572)
+- [Arabas & Pawlowska 2011 (Geosci. Model. Dev. 4)](http://doi.org/10.5194/gmd-4-15-2011) cited by: [Google Scholar](https://scholar.google.com/scholar?cites=16043580460518615487)
 
 # coalescence & condensation:
 ### collisional activation:
