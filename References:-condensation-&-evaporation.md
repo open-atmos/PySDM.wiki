@@ -19,6 +19,9 @@
 - [Abade et al. 2018 (J. Atmosf. Sci. 75(10))](https://doi.org/10.1175/JAS-D-18-0078.1)
 - [Li et al. 2019 (Atmos. Chem. Phys. 19)](http://doi.org/10.5194/acp-19-639-2019)
 
+### ventilation:
+- [Smolı́k et al. 2001 (J. Aerosol Sci. 32)](https://doi.org/10.1016/S0021-8502%2800%2900118-X) + [erratum](https://doi.org/10.1016/S0021-8502%2801%2900175-6)
+
 ### Ostwald ripening (even if not named so or mentioned in context of other process):
 - Ostwald 1900
 - [Hagen 1979](https://doi.org/10.1175/1520-0450%281979%29018%3C1035:ANCMFT%3E2.0.CO;2)
