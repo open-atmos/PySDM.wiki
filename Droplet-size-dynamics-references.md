@@ -28,6 +28,10 @@
 - [Abade et al. 2018 (J. Atmosf. Sci. 75(10))](https://doi.org/10.1175/JAS-D-18-0078.1)
 - [Li et al. 2019 (Atmos. Chem. Phys. 19)](http://doi.org/10.5194/acp-19-639-2019)
 
+### Szyszkowski equation:
+- [Szyszkowski 1908](http://doi.org/10.1515/zpch-1908-6425) citated by: [Google Scholar](https://scholar.google.com/scholar?cites=1422557283186114845)
+- [Lowe et al. 2016 (Atmos. Chem. Phys. 16)](http://doi.org/10.5194/acp-16-10941-2016)
+
 # coalescence & condensation:
 ### collisional activation:
 - [Hoffmann 2017 (Atmos. Chem. Phys. (17))](http://doi.org/10.5194/acp-17-8343-2017)
