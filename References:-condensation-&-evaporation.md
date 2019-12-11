@@ -65,6 +65,9 @@
 - [Szyszkowski 1908](http://doi.org/10.1515/zpch-1908-6425) citated by: [Google Scholar](https://scholar.google.com/scholar?cites=1422557283186114845)
 - [Lowe et al. 2016 (Atmos. Chem. Phys. 16)](http://doi.org/10.5194/acp-16-10941-2016)
 
+## co-condensation:
+- [Topping et al. 2013](http://doi.org/10.1038/ngeo1809)
+
 ### Lagrangian spectrum discretisation issues in condensation/activation:
 - [Kuba & Takeda 1982 (J. Meteorol. Soc. Jpn. II 60(4))](https://doi.org/10.2151/jmsj1965.60.4_978) cited by: [Google Scholar](https://scholar.google.pl/scholar?cites=14638518955619958283)
 - [Kreidenweis et al. 2003 (J. Geophys. Res. 108)](http://doi.org/10.1029/2002JD002697) cited by: [Google Scholar](https://scholar.google.com/scholar?cites=6075280627277188997)
