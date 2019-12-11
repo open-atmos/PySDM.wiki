@@ -42,6 +42,10 @@
 - [Schmeller & Geresdi 2019 (Atmos. Env. 198)](http://doi.org/10.1016/j.atmosenv.2018.10.064 )
 - [Flossmann & Wobrock 2019 (Atmosphere 10(9))](https://doi.org/10.3390/atmos10090520)
 
+### condensation/evaporation vs. droplet charge:
+- [Takahashi 1973 (J. Atmos. Sci. 30(2))](https://doi.org/10.1175/1520-0469%281973%29030%3C0249:EOCAEL%3E2.0.CO;2)
+- [Harrison & Ambaum 2008 (Proc. Royal Soc. A)](http://doi.org/10.1098/rspa.2008.0009)
+
 ### Szyszkowski equation:
 - [Szyszkowski 1908](http://doi.org/10.1515/zpch-1908-6425) citated by: [Google Scholar](https://scholar.google.com/scholar?cites=1422557283186114845)
 - [Lowe et al. 2016 (Atmos. Chem. Phys. 16)](http://doi.org/10.5194/acp-16-10941-2016)
