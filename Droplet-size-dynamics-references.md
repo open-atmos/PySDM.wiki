@@ -50,6 +50,15 @@
 - [Schmeller & Geresdi 2019 (Atmos. Env. 198)](http://doi.org/10.1016/j.atmosenv.2018.10.064 )
 - [Flossmann & Wobrock 2019 (Atmosphere 10(9))](https://doi.org/10.3390/atmos10090520)
 
+### radiative effects and condensation:
+- [Roach 1976 (QJRMS)](http://doi.org/10.1002/qj.49710243207)
+- [Barkstrom 1978 (J. Atmos. Sci.)](https://doi.org/10.1175/1520-0469%281978%29035%3C0665:SEORET%3E2.0.CO;2) 
+- Guzzi and Rizzi 1980
+- [Davies 1985](http://doi.org/10.1175/1520-0469%281985%29042<2820:ROCSTR>2.0.CO;2)
+- Austin et al. (1995) 
+- Harrington et al. 2000
+- [Clinger et al. 2019](http://doi.org/10.5194/acp-19-6295-2019)
+
 ### condensation/evaporation vs. droplet charge:
 - [Hogg 1931 (Nature)](http://doi.org/10.1038/128908b0)
 - [Takahashi 1973 (J. Atmos. Sci. 30(2))](https://doi.org/10.1175/1520-0469%281973%29030%3C0249:EOCAEL%3E2.0.CO;2)
