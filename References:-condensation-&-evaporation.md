@@ -19,6 +19,17 @@
 - [Abade et al. 2018 (J. Atmosf. Sci. 75(10))](https://doi.org/10.1175/JAS-D-18-0078.1)
 - [Li et al. 2019 (Atmos. Chem. Phys. 19)](http://doi.org/10.5194/acp-19-639-2019)
 
+### Ostwald ripening (even if not named so or mentioned in context of other process):
+- Ostwald 1900
+- [Hagen 1979](https://doi.org/10.1175/1520-0450%281979%29018%3C1035:ANCMFT%3E2.0.CO;2)
+- [Gelbard 1990](https://doi.org/10.1080/02786829008959355)
+- [Kulmala et al. 1992](https://doi.org/10.1016/0021-8502%2892%2990362-Y)
+- [Srivastava 1991](http://doi.org/10.1175/1520-0469%281991%29048<1596%3AGOCDBC>2.0.CO%3B2)
+- [Çelik and Marwitz 1999](https://doi.org/10.1175/1520-0469%281999%29056%3C3091:DSBBRP%3E2.0.CO;2)
+- [Wood et al. 2002](https://doi.org/10.1175/1520-0469%282002%29059%3C2681:HIITSR%3E2.0.CO;2)
+- [Baumgartner and Spichtinger 2018](https://doi.org/10.5194/acp-18-2525-2018)
+- [Yang_et_al_2018 (Atmos. Chem. Phys. 18)](http://doi.org/10.5194/acp-18-7313-2018)
+
 ### Hoppel gap:
 - [Hoppel et al. 1990 (J. Geophys. Res., 95)](http://doi.org/10.1029/JD095iD04p03659)
   cited by: [Google Scholar](https://scholar.google.com/scholar?cites=17806600625527043045)
