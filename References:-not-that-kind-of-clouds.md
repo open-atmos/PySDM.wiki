@@ -6,3 +6,11 @@
 ### Ouzo:
 - [Vitale and Katz 2003 (Langmuir)](http://doi.org/10.1021/la026842o)
 - [Grillo 2003](http://doi.org/10.1016/S0927-7757(03)00331-5)
+
+### Plankton:
+- [Jokulsdottir & Archer 2016](http://doi.org/10.5194/gmd-9-1455-2016)
+
+### Instruments:
+- [McMurry 2000](https://doi.org/10.1080/02786820050121512)
+
+### Hydrosol:
