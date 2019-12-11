@@ -1,3 +1,11 @@
+### updraft-downdraft cycle in adiabatic parcel:
+- [Korolev & Mazin 2003](https://doi.org/10.1175/1520-0469%282003%29060%3C2957:SOWVIC%3E2.0.CO;2)
+- [Pinsky et al. 2013 (J. Atmos. Sci.)](https://doi.org/10.1175/JAS-D-12-077.1)
+- [Korolev et al. 2013 (J. Atmos. Sci.)](https://doi.org/10.1175/JAS-D-12-0182.1)
+- [Arabas & Shima 2017 (Nonlin. Proc. Geophys.)](https://doi.org/10.5194/npg-24-535-2017)
+- [Jensen and Nugent 2017 (J. Atmos. Sci. 74)](http://doi.org/10.1175/JAS-D-15-0370.1)
+- [Yang_et_al_2018 (Atmos. Chem. Phys. 18)](http://doi.org/10.5194/acp-18-7313-2018)
+
 ### entraining parcel:
 - [Warner 1973](http://doi.org/10.1175/1520-0469%281973%29030<0256%3ATMOCCP>2.0.CO%3B2)
 - [Lee & Pruppacher 1977](http://doi.org/10.1007/BF00876119)
