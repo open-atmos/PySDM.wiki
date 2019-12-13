@@ -2,6 +2,7 @@
 - Coulier 1875
 - Maxwell 1877
 - Aitken 1880
+- [Berget 1914 ("Les problèmes de l'atmosphère")](https://archive.org/details/lesproblmesdela00berggoog/page/n10)
 - [Rudzki 1917 ("Zasady Meteorologii")](http://pbc.gda.pl/dlibra/docmetadata?id=18434)
 - [Köhler 1921](http://www.ngfweb.no/docs/NGF_GP_Vol02_no1.pdf) cited by: [Google Scholar](https://scholar.google.com/scholar?cites=9461053034601733090)
 - [Houghton 1932 (J. Appl. Phys.)](http://doi.org/10.1063/1.1745072)
