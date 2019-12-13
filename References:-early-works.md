@@ -1,0 +1,19 @@
+### early works:
+- Coulier 1875 cited by: [Google Scholar](https://scholar.google.com/scholar?cites=5134968618002558621)
+- Maxwell 1877
+- Aitken 1880
+- [Berget 1914 ("Les problèmes de l'atmosphère")](https://archive.org/details/lesproblmesdela00berggoog/page/n10)
+- [Rudzki 1917 ("Zasady Meteorologii")](http://pbc.gda.pl/dlibra/docmetadata?id=18434)
+- [Köhler 1921](http://www.ngfweb.no/docs/NGF_GP_Vol02_no1.pdf) cited by: [Google Scholar](https://scholar.google.com/scholar?cites=9461053034601733090)
+- [Houghton 1932 (J. Appl. Phys.)](http://doi.org/10.1063/1.1745072)
+- [Bennett 1934 (QJRMS 60)](http://doi.org/10.1002/qj.49706025303)
+- [Köhler 1936 (T.  Faraday  Soc. 32)](http://doi.org/10.1039/TF9363201152)
+- [Schumann 1940 (QJRMS)](http://doi.org/10.1002/qj.49706628508)
+- Langmuir 1944
+- [Howell 1949](http://doi.org/10.1175/1520-0469%281949%29006<0134:TGOCDI>2.0.CO;2)
+- [Kraus & Smith 1949 (Aust. J. Sci. Res.)](http://doi.org/10.1071/CH9490376)
+- [Tsuji 1950 (J. Meteorol. Soc. Jpn Ser. II 28)](https://doi.org/10.2151/jmsj1923.28.4_122)
+- [Frank 1950 (Proc. Royal Soc. A)](http://doi.org/10.1098/rspa.1950.0080)
+- [Squires 1952 (Aust. J. Sci. Res)](http://doi.org/10.1071/CH9520059)
+- [Ludlam & Mason 1957 (volume 10/48 of "Encyclopedia of Physics")](http://doi.org/10.1007/978-3-642-45881-1_9)
+- [Twomey 1959 (Pure Appl. Geophys.)](http://doi.org/10.1007/BF01993560)
