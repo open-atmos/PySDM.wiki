@@ -1,5 +1,6 @@
 ### 19th century:
 - Coulier 1875 cited by: [Google Scholar](https://scholar.google.com/scholar?cites=5134968618002558621)
+- [Thomson (Kelvin) 1871 (Phil. Mag. 42)](https://doi.org/10.1080/14786447108640606) 
 - Maxwell 1877
 - Aitken 1880
 
