@@ -1,8 +1,9 @@
-### 19th century:
+### relevant 19-th century works:
 - [Thomson (Kelvin) 1871 (Phil. Mag. 42)](https://doi.org/10.1080/14786447108640606) 
 - Coulier 1875 cited by: [Google Scholar](https://scholar.google.com/scholar?cites=5134968618002558621)
 - Maxwell 1877
 - Aitken 1880
+- [Raoult 1886 (C. R. Acad. Sci., 103(2))](https://gallica.bnf.fr/ark:/12148/bpt6k3059r/f1127) cited by: [Google Scholar](https://scholar.google.com/scholar?cites=4573598374643433283)
 
 ### 1910-s
 - [Berget 1914 ("Les problèmes de l'atmosphère")](https://archive.org/details/lesproblmesdela00berggoog/page/n10)
