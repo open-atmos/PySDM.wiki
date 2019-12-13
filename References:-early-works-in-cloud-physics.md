@@ -6,6 +6,7 @@
 - [Raoult 1886 (C. R. Acad. Sci., 103(2))](https://gallica.bnf.fr/ark:/12148/bpt6k3059r/f1127) cited by: [Google Scholar](https://scholar.google.com/scholar?cites=4573598374643433283)
 
 ### 1910-s
+- [Wegener 1911 ("Thermodynamik der Atmosphäre")](http://www.worldcat.org/oclc/39667532)
 - [Berget 1914 ("Les problèmes de l'atmosphère")](https://archive.org/details/lesproblmesdela00berggoog/page/n10)
 - [Rudzki 1917 ("Zasady Meteorologii")](http://pbc.gda.pl/dlibra/docmetadata?id=18434)
 
