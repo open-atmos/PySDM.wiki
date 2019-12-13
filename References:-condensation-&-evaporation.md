@@ -1,5 +1,5 @@
 ### early works:
-- Coulier 1875
+- Coulier 1875 cited by: [Google Scholar](https://scholar.google.com/scholar?cites=5134968618002558621)
 - Maxwell 1877
 - Aitken 1880
 - [Berget 1914 ("Les problèmes de l'atmosphère")](https://archive.org/details/lesproblmesdela00berggoog/page/n10)
