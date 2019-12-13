@@ -14,6 +14,7 @@
 - [Tsuji 1950 (J. Meteorol. Soc. Jpn Ser. II 28)](https://doi.org/10.2151/jmsj1923.28.4_122)
 - [Frank 1950 (Proc. Royal Soc. A)](http://doi.org/10.1098/rspa.1950.0080)
 - [Squires 1952 (Aust. J. Sci. Res)](http://doi.org/10.1071/CH9520059)
+- [Ludlam & Mason 1957 (volume 10/48 of "Encyclopedia of Physics")](http://doi.org/10.1007/978-3-642-45881-1_9)
 - [Twomey 1959 (Pure Appl. Geophys.)](http://doi.org/10.1007/BF01993560)
 
 ### droplet heat budget, droplet temperatures:
