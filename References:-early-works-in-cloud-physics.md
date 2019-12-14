@@ -1,4 +1,5 @@
 ### relevant 19-th century works:
+- Dalton 1802 (Mem. Lit. Philos. Soc. Manchester)
 - [August 1828 (Ann. Phys. 89)](http://doi.org/10.1002/andp.18280890511) cited by: [Google Scholar](https://scholar.google.be/scholar?cites=3635315372942336193)
 - [Magnus 1844 (Ann. Phys. Chem. 61)](http://doi.org/10.1002/andp.18441370202) cited by: [Google Scholar](https://scholar.google.com/scholar?cites=2489581165529099865)
 - [Thomson (Kelvin) 1871 (Phil. Mag. 42)](https://doi.org/10.1080/14786447108640606) 
