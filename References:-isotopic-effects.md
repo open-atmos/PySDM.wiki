@@ -13,7 +13,7 @@
   "_The isotopic composition of cyclonic precipitation_"
 - [Joussaume et al. 1984 (Nature 311)](http://doi.org/10.1038/311024a0)   
   "_A general circulation model of water isotope cycles in the atmosphere_"
-- [Jouzel & Merlivat 1984 (J. Geophys. Res. 89)](http://doi.org/10.1029/JD089iD07p11749)
+- [Jouzel & Merlivat 1984 (J. Geophys. Res. 89)](http://doi.org/10.1029/JD089iD07p11749)   
   "_Deuterium and oxygen 18 in precipitation: Modeling of the isotopic effects during snow formation_"
 - [Gedzelman & Arnold 1994 (J. Geophys. Res. 99)](https://doi.org/10.1029%2F93JD03518)   
   "_Modeling the isotopic composition of precipitation_"
