@@ -61,8 +61,11 @@
 - [Barkstrom 1978 (J. Atmos. Sci.)](https://doi.org/10.1175/1520-0469%281978%29035%3C0665:SEORET%3E2.0.CO;2) 
 - Guzzi and Rizzi 1980
 - [Davies 1985](http://doi.org/10.1175/1520-0469%281985%29042<2820:ROCSTR>2.0.CO;2)
-- Austin et al. (1995) 
-- Harrington et al. 2000
+- [Bott et al. 1990 (J. Atmos. Sci)](http://doi.org/10.1175/1520-0469%281990%29047$<$2153:ARFMWA$>$2.0.CO;2)
+- [Austin et al. 1995 (J. Geophys. Res.)](http://doi.org/10.1029/95JD01268) 
+- [Harrington et al. 2000 (J. Atmos. Sci.)](10.1175/1520-0469%282000%29057<0766:RIOTGO>2.0.CO;2)
+- [Marquis & Harrington 2005 (J. Geophys. Res.)](http://doi.org/10.1029/2004JD005401)
+- [Brewster 2015 (Int. J. Heat Mass Trans.)](http://doi.org/10.1016/j.ijheatmasstransfer.2015.03.055)
 - [Clinger et al. 2019](http://doi.org/10.5194/acp-19-6295-2019)
 
 ### condensation/evaporation vs. droplet charge:
