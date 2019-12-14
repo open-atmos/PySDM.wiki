@@ -1,4 +1,5 @@
 ### relevant 19-th century works:
+- [Magnus 1844 (Ann. Phys. Chem. 61)](http://doi.org/10.1002/andp.18441370202)
 - [Thomson (Kelvin) 1871 (Phil. Mag. 42)](https://doi.org/10.1080/14786447108640606) 
 - Coulier 1875 cited by: [Google Scholar](https://scholar.google.com/scholar?cites=5134968618002558621)
 - Maxwell 1877
