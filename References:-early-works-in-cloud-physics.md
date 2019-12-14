@@ -21,6 +21,7 @@
 ### 1930-s
 - [Houghton 1932 (J. Appl. Phys.)](http://doi.org/10.1063/1.1745072)
 - [Bennett 1934 (QJRMS 60)](http://doi.org/10.1002/qj.49706025303)
+- [Bergeron 1935 (Proc. 5th Assembly U.G.G.I.)]() cited by: [Google Scholar](https://scholar.google.com/scholar?cites=6048590988138012399)
 - [Köhler 1936 (T.  Faraday  Soc. 32)](http://doi.org/10.1039/TF9363201152)
 
 ### 1940-s
