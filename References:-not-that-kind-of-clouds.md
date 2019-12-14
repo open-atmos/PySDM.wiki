@@ -1,3 +1,6 @@
+### Aerosol nucleation
+- [Anttila et al. 2004 (Atmos. Chem. Phys.)](http://doi.org/10.5194/acp-4-1071-2004)
+
 ### Venus:
 - [Hansen & Arking 1971 (Science 171(3972))](http://doi.org/10.1126/science.171.3972.669 )
 - [Young 1973 (Icarus 18)](http://doi.org/10.1016/0019-1035%2873%2990059-6)
