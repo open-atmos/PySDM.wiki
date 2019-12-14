@@ -8,6 +8,7 @@
 - [Baumgartner & Spichtinger 2018 (Theor. Comput. Fluid Dyn. 32(1))](http://doi.org/10.1007/s00162-017-0437-x)
 
 ### supersaturation fluctuations, stochastic condensation:
+- [Arenberg 1939 (J. Atmos. Sci.)](http://doi.org/10.1175/1520-0477-20.10.444)
 - [Sommeria & Deardorff 1977 (J. Atmos. Sci. 34(2))](https://doi.org/10.1175/1520-0469%281977%29034%3C0344:SSCIMO%3E2.0.CO;2)
 - [Clark & Hall 1979 (J. Atmos. Sci. 36(3))](http://doi.org/10.1175/1520-0469%281979%29036<0470:ANEOSC>2.0.CO;2)
 - [Politovich & Cooper 1988 (J. Atmos. Sci.)](https://doi.org/10.1175/1520-0469%281988%29045%3C1651:VOTSIC%3E2.0.CO;2)
