@@ -1,7 +1,9 @@
 ### relevant 19-th century works:
 - Dalton 1802 (Mem. Lit. Philos. Soc. Manchester)
 - [August 1828 (Ann. Phys. 89)](http://doi.org/10.1002/andp.18280890511) cited by: [Google Scholar](https://scholar.google.be/scholar?cites=3635315372942336193)
+- [Clapeyron 1834 (J. École Polyt. 23)](http://gallica.bnf.fr/ark:/12148/bpt6k4336791/f157)
 - [Magnus 1844 (Ann. Phys. Chem. 61)](http://doi.org/10.1002/andp.18441370202) cited by: [Google Scholar](https://scholar.google.com/scholar?cites=2489581165529099865)
+- [Clausius 1850 (Ann. Phys. 155)](https://doi.org/10.1002%2Fandp.18501550403)
 - [Thomson (Kelvin) 1871 (Phil. Mag. 42)](https://doi.org/10.1080/14786447108640606) 
 - Coulier 1875 cited by: [Google Scholar](https://scholar.google.com/scholar?cites=5134968618002558621)
 - Maxwell 1877
