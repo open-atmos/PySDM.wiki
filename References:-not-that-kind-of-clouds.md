@@ -15,5 +15,6 @@
 
 ### Instruments:
 - [McMurry 2000](https://doi.org/10.1080/02786820050121512)
-
+- [Roberts & Nenes 2005 (Aerosol Sci. Tech.)](http://doi.org/10.1080/027868290913988)
+- [Raatikainen et al. 2014 (Aerosol Sci. Tech.)](http://doi.org/10.1080/02786826.2014.899429)
 ### Hydrosol:
