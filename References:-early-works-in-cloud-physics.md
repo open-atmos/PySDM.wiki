@@ -1,3 +1,6 @@
+### relevant 18-th century works:
+- [Darwin 1788 (Phil. Trans. Roy. Soc. London 78)](https://doi.org/10.1098/rstl.1788.0005)
+
 ### relevant 19-th century works:
 - Dalton 1802 (Mem. Lit. Philos. Soc. Manchester)
 - [August 1828 (Ann. Phys. 89)](http://doi.org/10.1002/andp.18280890511) cited by: [Google Scholar](https://scholar.google.be/scholar?cites=3635315372942336193)
