@@ -31,6 +31,7 @@
 
 ### Ostwald ripening (even if not named so or mentioned in context of other process):
 - Ostwald 1900
+- [Arenberg 1939 (J. Atmos. Sci.)](http://doi.org/10.1175/1520-0477-20.10.444)
 - [Hagen 1979](https://doi.org/10.1175/1520-0450%281979%29018%3C1035:ANCMFT%3E2.0.CO;2)
 - [Gelbard 1990](https://doi.org/10.1080/02786829008959355)
 - [Kulmala et al. 1992](https://doi.org/10.1016/0021-8502%2892%2990362-Y)
