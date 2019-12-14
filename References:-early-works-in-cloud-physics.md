@@ -1,6 +1,7 @@
 ### relevant 18-th century works:
-- [Fahrenheit 1724 (Phil. Trans. 33)](http://dx.doi.org/10.1098/rstl.1724.0016)
-- [Darwin 1788 (Phil. Trans. Roy. Soc. London 78)](https://doi.org/10.1098/rstl.1788.0005)
+- [Fahrenheit 1724 (Phil. Trans. 33)](http://dx.doi.org/10.1098/rstl.1724.0016)   
+- [Darwin 1788 (Phil. Trans. Roy. Soc. London 78)](https://doi.org/10.1098/rstl.1788.0005)   
+    "_Frigorific experiments on the mechanical expansion of air, explaining the cause of the great degree of cold on the summits of high mountains, the sudden condensation of aerial vapour, and of the perpetual mutability of atmospheric heat_"
 
 ### relevant 19-th century works:
 - Dalton 1802 (Mem. Lit. Philos. Soc. Manchester)
