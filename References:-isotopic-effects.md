@@ -1,0 +1,58 @@
+### chronologically 
+- [Dansgaard 1953 (Tellus 5)](https://doi.org/10.3402%2Ftellusa.v5i4.8697) [>cited by<](https://scholar.google.com/scholar?cites=1781955734696143519)    
+  "_The abundance of O^18 in atmospheric water and water vapour_"
+- [Bolin 1959 (Proc. 2nd UN Intl. Conf. Peaceful Uses of Atomic Energy)](https://www.osti.gov/biblio/4290366)      
+  "_On the use of tritium as a tracer for water in nature_"
+- [Dansgaard 1964 (Tellus 16)](https://doi.org/10.3402%2Ftellusa.v16i4.8993) [>cited by<](https://scholar.google.com/scholar?cites=9130404876064148996)   
+  "_Stable isotopes in precipitation_"
+- [Ehhalt 1971 (J. Geophys. Res. 76)](https://doi.org/10.1029%2FJC076i030p07351)   
+  "_Vertical profiles and transport of HTO in the troposphere_"
+- [Knight et al. 1975 (J. Atmos. Sci. 32)](https://doi.org/10.1175%2F1520-0469%281975%29032%3C1990%3ARATVOD%3E2.0.CO%3B2)   
+  "_Radial and tangential variation of deuterium in hailstones_"
+- [Gedzelman & Lawrence 1982 (J. Appl. Meteorol. 21)](https://doi.org/10.1175%2F1520-0450%281982%29021%3C1385%3ATICOCP%3E2.0.CO%3B2)    
+  "_The isotopic composition of cyclonic precipitation_"
+- [Joussaume et al. 1984 (Nature 311)](http://doi.org/10.1038/311024a0)   
+  "_A general circulation model of water isotope cycles in the atmosphere_"
+- [Jouzel & Merlivat 1984 (J. Geophys. Res. 89)](http://doi.org/10.1029/JD089iD07p11749)
+  "_Deuterium and oxygen 18 in precipitation: Modeling of the isotopic effects during snow formation_"
+- [Gedzelman & Arnold 1994 (J. Geophys. Res. 99)](https://doi.org/10.1029%2F93JD03518)   
+  "_Modeling the isotopic composition of precipitation_"
+- [Gat 1996 (Annu. Rev. Earth Planet. Sci. 24)](https://doi.org/10.1146%2Fannurev.earth.24.1.225)    
+  "_Oxygen and hydrogen isotopes in the hydrologic cycle_"
+- [Ehhalt et al. 2005 (J. Geophys. Res. 110)](https://doi.org/10.1029%2F2004JD005569)   
+  "_Vertical profiles of HDO/H2O in the troposphere_"
+- [Smith et al. 2006 (Geophys. Res. Lett. 33)](http://doi.org/10.1029/2005GL024078)   
+  "_Role of deep convection in establishing the isotopic composition of
+water vapor in the tropical transition layer_"
+- [Barkan & Luz 2007 (Rapid Commun. Mass Spectrom. 21)](https://doi.org/10.1002/rcm.3180)   
+  "_Diffusivity fractionations of H_2 ^{16}O/H_2 ^{17}O and H_2 ^{16}O/H_2^{18}O in air and their implications for isotope hydrology_"
+- [Bony et al. 2008 (J. Geophys. Res. 113)](http://doi.org/10.1029/2008JD009942)   
+  "_Influence of convective processes on the isotopic
+composition (d 18 O and dD) of precipitation and water
+vapor in the tropics: 1. Radiative-convective equilibrium and Tropical Ocean–Global
+Atmosphere–Coupled Ocean-Atmosphere Response
+Experiment (TOGA-COARE) simulations_"
+- [Horita et al. 2008 (Isotopes Environ. Health Stud. 44)](http://doi.org/10.1080/10256010801887174)   
+  "_Isotope effects in the evaporation of water: a status report of the Craig–Gordon model_"
+- [Chialvo & Horita 2009 (J. Chem. Phys.)](http://doi.org/10.1063/1.3082401)   
+  "_Liquid-vapor equilibrium isotopic fractionation of water: How well can
+classical water models predict it?_"
+- [Lee et al. 2009 (Geophys. Res. Lett. 36)](http://doi.org/10.1029/2009GL040880)   
+  "_Sensitivity of stable water isotopic values to convective
+parameterization schemes_"
+- [Uemura et al. 2010 (Geophys. Res. Lett. 37)](http://doi.org/10.1029/2009GL041960)   
+  "_Triple isotope composition of oxygen in atmospheric water vapor_"
+- [Galewsky et al. 2010 (J. Geophys. Res. 115)](http://doi.org/10.1029/2009JD013651)   
+  "_An advection‐condensation model for subtropical water vapor isotopic ratios_"
+- [Nelson 2011 (Atmos. Chem. Phys. 11)](https://doi.org/10.5194%2Facp-11-11351-2011)   
+  "_Theory of isotopic fractionation on facetted ice crystals_"
+- [Aggarwal et al. 2012 (Geophys. Res. Lett. 39)](https://doi.org/10.1029%2F2012GL051937)   
+  "_Stable isotopes in global precipitation: a unified interpretation based on atmospheric moisture residence time_"
+- [Kurita 2013 (J. Geophys. Res. 118)](https://doi.org/10.1002/jgrd.50754)   
+  "_Water isotopic variability in response to mesoscale convective system over the tropical ocean_"
+- [Aggarwal et al. 2016 (Nature Geosci. 9)](https://doi.org/10.1038/ngeo2739)   
+  "_Proportions of convective and stratiform precipitation revealed in water isotope ratios_"
+- [Lowenthal et al. 2016 (J. Atmos. Oceanic Tech.)](https://doi.org/10.1175/JTECH-D-15-0233.1)   
+  "_Isotopic Fractionation in Wintertime Orographic Clouds_"
+- [Graf et al. 2019 (Atmos. Chem. Phys. 19)](https://doi.org/10.5194/acp-19-747-2019)   
+  "_A new interpretative framework for below-cloud effects on stable water isotopes in vapour and rain_"
