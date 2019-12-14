@@ -1,3 +1,6 @@
+### 1880-s
+- [Aitken 1881 (Nature 23)](https://doi.org/10.1038/023384a0)
+
 ### 1930-s
 - [Hogg 1931 (Nature 128)](http://doi.org/10.1038/128908b0)
 
