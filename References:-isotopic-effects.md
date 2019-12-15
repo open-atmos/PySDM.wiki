@@ -9,6 +9,8 @@
   "_Vertical profiles and transport of HTO in the troposphere_"
 - [Knight et al. 1975 (J. Atmos. Sci. 32)](https://doi.org/10.1175%2F1520-0469%281975%29032%3C1990%3ARATVOD%3E2.0.CO%3B2)   
   "_Radial and tangential variation of deuterium in hailstones_"
+- [Kennedy et al. 1979 (Water Res. Res. 15)](https://doi.org/10.1029/WR015i003p00687)   
+  "_Variation of Rain Chemistry During Storms at Two Sites in Northern California_"
 - [Gedzelman & Lawrence 1982 (J. Appl. Meteorol. 21)](https://doi.org/10.1175%2F1520-0450%281982%29021%3C1385%3ATICOCP%3E2.0.CO%3B2)    
   "_The isotopic composition of cyclonic precipitation_"
 - [Joussaume et al. 1984 (Nature 311)](http://doi.org/10.1038/311024a0)   
@@ -19,6 +21,8 @@
   "_Modeling the isotopic composition of precipitation_"
 - [Gat 1996 (Annu. Rev. Earth Planet. Sci. 24)](https://doi.org/10.1146%2Fannurev.earth.24.1.225)    
   "_Oxygen and hydrogen isotopes in the hydrologic cycle_"
+- [Cappa et al. 2003 (J. Geophys. Res. Atmos. 108)](http://doi.org/10.1029/2003JD003597)   
+  "_Isotopic fractionation of water during evaporation_"
 - [Ehhalt et al. 2005 (J. Geophys. Res. 110)](https://doi.org/10.1029%2F2004JD005569)   
   "_Vertical profiles of HDO/H2O in the troposphere_"
 - [Smith et al. 2006 (Geophys. Res. Lett. 33)](http://doi.org/10.1029/2005GL024078)   
