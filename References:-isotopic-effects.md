@@ -53,7 +53,7 @@
   "_Deuterium and oxygen 18 in precipitation: Modeling of the isotopic effects during snow formation_"
 
 ### kinetic effects in evaporation of water
-- Stewart 1975 (J. Geophys. Res 80) 
+- [Stewart 1975 (J. Geophys. Res 80)](https://doi.org/10.1029/JC080i009p01133)   
   "_Stable isotope frationation due to evaporation and isotopic exchange of falling water drops: Application to atmospheric processes and evaporation of lakes_"
 
 ### radioactive
