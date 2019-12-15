@@ -3,6 +3,8 @@
   "_The abundance of O^18 in atmospheric water and water vapour_"
 - [Bolin 1959 (Proc. 2nd UN Intl. Conf. Peaceful Uses of Atomic Energy)](https://www.osti.gov/biblio/4290366)      
   "_On the use of tritium as a tracer for water in nature_"
+- [Picciotto et al. 1960 (Nature 187)](http://doi.org/10.1038/187857a0)   
+  "_Isotopic composition and temperature of formation of Antarctic snows_"
 - [Dansgaard 1964 (Tellus 16)](https://doi.org/10.3402%2Ftellusa.v16i4.8993) [>cited by<](https://scholar.google.com/scholar?cites=9130404876064148996)   
   "_Stable isotopes in precipitation_"
 - [Ehhalt 1971 (J. Geophys. Res. 76)](https://doi.org/10.1029%2FJC076i030p07351)   
