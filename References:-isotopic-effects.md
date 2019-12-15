@@ -41,7 +41,7 @@
   "_Molecular diffusivities of water H2160, HD160, and H118 0  in gases_"
 
 ### kinetic effects in ice formation
-- [Jouzel & Merlivat 1984 (J. Geophys. Res. 89)](http://doi.org/10.1029/JD089iD07p11749)   
+- [Jouzel & Merlivat 1984 (J. Geophys. Res. 89)](http://doi.org/10.1029/JD089iD07p11749) [>cited by<](https://scholar.google.com/scholar?cites=14970463043361522673)   
   "_Deuterium and oxygen 18 in precipitation: Modeling of the isotopic effects during snow formation_"
 
 ### kinetic effects in evaporation of water
