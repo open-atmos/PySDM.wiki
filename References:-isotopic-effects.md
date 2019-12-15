@@ -18,6 +18,10 @@
 - [Gourcy et al. 2005](https://doi.org/10.1007/1-4020-3023-1_4)   
   "_Stable Oxygen and Hydrogen Isotopes in Precipitation_"
 
+### Rayleigh distillation/fractionation
+- [Rayleigh 1902 (Philos. Mag. 4)](https://doi.org/10.1080/14786440209462876)   
+  "_On the distillation of binary mixtures_"
+
 ### radioactive
 - [Ehhalt 1971 (J. Geophys. Res. 76)](https://doi.org/10.1029%2FJC076i030p07351)   
   "_Vertical profiles and transport of HTO in the troposphere_"
@@ -28,15 +32,17 @@
 - [Lowenthal et al. 2016 (J. Atmos. Oceanic Tech.)](https://doi.org/10.1175/JTECH-D-15-0233.1)   
   "_Isotopic Fractionation in Wintertime Orographic Clouds_" 
 
-### ...
+### GCM studies
+- [Joussaume et al. 1984 (Nature 311)](http://doi.org/10.1038/311024a0)   
+  "_A general circulation model of water isotope cycles in the atmosphere_"
+
+
 - [Knight et al. 1975 (J. Atmos. Sci. 32)](https://doi.org/10.1175%2F1520-0469%281975%29032%3C1990%3ARATVOD%3E2.0.CO%3B2)   
   "_Radial and tangential variation of deuterium in hailstones_"
 - [Kennedy et al. 1979 (Water Res. Res. 15)](https://doi.org/10.1029/WR015i003p00687)   
   "_Variation of Rain Chemistry During Storms at Two Sites in Northern California_"
 - [Gedzelman & Lawrence 1982 (J. Appl. Meteorol. 21)](https://doi.org/10.1175%2F1520-0450%281982%29021%3C1385%3ATICOCP%3E2.0.CO%3B2)    
   "_The isotopic composition of cyclonic precipitation_"
-- [Joussaume et al. 1984 (Nature 311)](http://doi.org/10.1038/311024a0)   
-  "_A general circulation model of water isotope cycles in the atmosphere_"
 - [Jouzel & Merlivat 1984 (J. Geophys. Res. 89)](http://doi.org/10.1029/JD089iD07p11749)   
   "_Deuterium and oxygen 18 in precipitation: Modeling of the isotopic effects during snow formation_"
 - [Warburton & DeFelice 1986 (Atmos. Res., 20)](http://doi.org/10.1016/0169-8095(86)90004-9)   
