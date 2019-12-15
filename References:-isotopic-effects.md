@@ -13,9 +13,10 @@
   "_Isotopic composition and temperature of formation of Antarctic snows_"
 - [Ehhalt et al. 1963 (J. Geophys. Res. 68)](https://doi.org/10.1029/JZ068i013p03775)   
   "_Deuterium and oxygen 18 in rainwater_"
-
 - [Eriksson 1965 (Tellus)](https://doi.org/10.1111/j.2153-3490.1965.tb00212.x)     
   "_Deuterium and oxygen 18 in precipitation and other natural waters, Some theoretical considerations_"
+- O’Neil 1968 (J. Chem. Phys. 72)    
+  "_Hydrogen  and  oxygen  isotope  fractionation between ice and water_"
 
 ### reviews:
 - [Gourcy et al. 2005](https://doi.org/10.1007/1-4020-3023-1_4)   
