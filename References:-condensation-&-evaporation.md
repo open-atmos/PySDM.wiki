@@ -83,6 +83,7 @@
 
 ## co-condensation:
 - [Topping et al. 2013](http://doi.org/10.1038/ngeo1809)
+- [Hu et al. 2018 (Atmos. Chem. Phys.)](http://doi.org/10.5194/acp-18-14925-2018)
 
 ### Lagrangian spectrum discretisation issues in condensation/activation:
 - [Kuba & Takeda 1982 (J. Meteorol. Soc. Jpn. II 60(4))](https://doi.org/10.2151/jmsj1965.60.4_978) cited by: [Google Scholar](https://scholar.google.pl/scholar?cites=14638518955619958283)
