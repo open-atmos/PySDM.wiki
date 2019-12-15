@@ -121,9 +121,12 @@ parameterization schemes_"
   "_Theory of isotopic fractionation on facetted ice crystals_"
 - [Aggarwal et al. 2012 (Geophys. Res. Lett. 39)](https://doi.org/10.1029%2F2012GL051937)   
   "_Stable isotopes in global precipitation: a unified interpretation based on atmospheric moisture residence time_"
+- [Spiegel et al. 2012 (Atmos. Chem. Phys.)](https://doi.org/10.5194/acp-12-9855-2012)    
+  "_Stable water isotopologue ratios in fog and cloud droplets of liquid clouds are not size-dependent _"
 - [Kurita 2013 (J. Geophys. Res. 118)](https://doi.org/10.1002/jgrd.50754)   
   "_Water isotopic variability in response to mesoscale convective system over the tropical ocean_"
 - [Aggarwal et al. 2016 (Nature Geosci. 9)](https://doi.org/10.1038/ngeo2739)   
   "_Proportions of convective and stratiform precipitation revealed in water isotope ratios_"
 - [Graf et al. 2019 (Atmos. Chem. Phys. 19)](https://doi.org/10.5194/acp-19-747-2019)   
   "_A new interpretative framework for below-cloud effects on stable water isotopes in vapour and rain_"
+
