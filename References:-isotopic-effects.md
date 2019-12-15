@@ -1,9 +1,9 @@
 ### early works 
-- Gilfilllan 1934 (J. Am. Chem. Soc. 56)
+- Gilfilllan 1934 (J. Am. Chem. Soc. 56)   
   "_The isotopic composition of seawater_"
-- [Urey, H.C. 1947 (J. Chem. Soc. 562)](http://doi.org/10.1039/JR9470000562)
+- [Urey, H.C. 1947 (J. Chem. Soc. 562)](http://doi.org/10.1039/JR9470000562)   
   "_The thermodynamic properties of isotopic substances_"
-- [Friedman 1953 (Geochim. Cosmochim. Acta 4)](https://doi.org/10.1016/0016-7037(53)90066-0)
+- [Friedman 1953 (Geochim. Cosmochim. Acta 4)](https://doi.org/10.1016/0016-7037(53)90066-0)   
   "_Deuterium content of natural waters and other substances_"
 - [Dansgaard 1953 (Tellus 5)](https://doi.org/10.3402%2Ftellusa.v5i4.8697) [>cited by<](https://scholar.google.com/scholar?cites=1781955734696143519)    
   "_The abundance of O^18 in atmospheric water and water vapour_"
