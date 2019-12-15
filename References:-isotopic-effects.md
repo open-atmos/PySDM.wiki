@@ -1,6 +1,8 @@
 ### reviews:
 - [Gourcy et al. 2005](https://doi.org/10.1007/1-4020-3023-1_4)   
   "_Stable Oxygen and Hydrogen Isotopes in Precipitation_"
+- [Jozuel 1986 (in "In Handbook of Environmental Isotope Geochemistry, Vol. 2")](http://doi.org/10.1016/B978-0-444-42225-5.50007-3)   
+  "_Isotopes in cloud physics: multiphase and multistage condensation processes_"
 - [Jozuel 2003](https://doi.org/10.1016/B0-08-043751-6/04040-8)    
   "_Water Stable Isotopes: Atmospheric Composition and Applications in Polar Ice Core Studies_"
 - [Galewsky et al. 2016 (Rev. Geophys.)](http://doi.org/10.1002/2015RG000512)   
