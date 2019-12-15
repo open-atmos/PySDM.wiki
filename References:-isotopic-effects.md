@@ -15,6 +15,8 @@
   "_Deuterium and oxygen 18 in rainwater_"
 - [Dansgaard 1964 (Tellus 16)](https://doi.org/10.3402%2Ftellusa.v16i4.8993) [>cited by<](https://scholar.google.com/scholar?cites=9130404876064148996)   
   "_Stable isotopes in precipitation_"
+- [Eriksson 1965 (Tellus)](https://doi.org/10.1111/j.2153-3490.1965.tb00212.x)     
+  "_Deuterium and oxygen 18 in precipitation and other natural waters, Some theoretical considerations_"
 
 ### reviews:
 - [Gourcy et al. 2005](https://doi.org/10.1007/1-4020-3023-1_4)   
