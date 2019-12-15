@@ -17,6 +17,8 @@
   "_A general circulation model of water isotope cycles in the atmosphere_"
 - [Jouzel & Merlivat 1984 (J. Geophys. Res. 89)](http://doi.org/10.1029/JD089iD07p11749)   
   "_Deuterium and oxygen 18 in precipitation: Modeling of the isotopic effects during snow formation_"
+- [Demoz et al. 1991 (Atmos. Res.)](http://doi.org/10.1016/0169-8095(91)90039-Y)   
+  "_The influence of riming on the oxygen isotopic composition of ice-phase precipitation_"
 - [Gedzelman & Arnold 1994 (J. Geophys. Res. 99)](https://doi.org/10.1029%2F93JD03518)   
   "_Modeling the isotopic composition of precipitation_"
 - [Gat 1996 (Annu. Rev. Earth Planet. Sci. 24)](https://doi.org/10.1146%2Fannurev.earth.24.1.225)    
