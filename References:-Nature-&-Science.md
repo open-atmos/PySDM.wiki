@@ -14,7 +14,10 @@
 - [Houghton 1959 (Science 129)](http://doi.org/10.1126/science.129.3345.307)
 
 ### 1960-s
-- [Fletcher 1961 (Science 134)](https://doi.org/10.1126/science.134.3476.361)
+- [Picciotto et al. 1960 (Nature 187)](http://doi.org/10.1038/187857a0)   
+  "_Isotopic composition and temperature of formation of Antarctic snows_"
+- [Fletcher 1961 (Science 134)](https://doi.org/10.1126/science.134.3476.361)   
+  "_Freezing Nuclei, Meteors, and Rainfall_"
 
 ### 1970-s
 - [Schnell & Vali 1972 (Nature 236)](https://doi.org/10.1038/236163a0)
