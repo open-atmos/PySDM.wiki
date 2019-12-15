@@ -52,6 +52,10 @@
 - [Ehhalt 1971 (J. Geophys. Res. 76)](https://doi.org/10.1029%2FJC076i030p07351)   
   "_Vertical profiles and transport of HTO in the troposphere_"
 
+### kinematic model studies
+- [Gedzelman & Arnold 1994 (J. Geophys. Res. 99)](https://doi.org/10.1029%2F93JD03518)   
+  "_Modeling the isotopic composition of precipitation_"
+
 ### studies using WRF
 - Blossey et al. 2015
 - Moore et al. 2016
@@ -71,8 +75,6 @@
   "_Oxygen isotopic composition of central Sierra Nevada precipitation, I. Identification of ice-phase water capture regions in winter storms_"
 - [Demoz et al. 1991 (Atmos. Res.)](http://doi.org/10.1016/0169-8095(91)90039-Y)   
   "_The influence of riming on the oxygen isotopic composition of ice-phase precipitation_"
-- [Gedzelman & Arnold 1994 (J. Geophys. Res. 99)](https://doi.org/10.1029%2F93JD03518)   
-  "_Modeling the isotopic composition of precipitation_"
 - [Gat 1996 (Annu. Rev. Earth Planet. Sci. 24)](https://doi.org/10.1146%2Fannurev.earth.24.1.225)    
   "_Oxygen and hydrogen isotopes in the hydrologic cycle_"
 - [Cappa et al. 2003 (J. Geophys. Res. Atmos. 108)](http://doi.org/10.1029/2003JD003597)   
