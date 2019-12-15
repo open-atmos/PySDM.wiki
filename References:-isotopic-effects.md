@@ -62,6 +62,10 @@
 - [Ehhalt 1971 (J. Geophys. Res. 76)](https://doi.org/10.1029%2FJC076i030p07351)   
   "_Vertical profiles and transport of HTO in the troposphere_"
 
+### parcel model studies
+- [Bolot et al. 2013 (Atmos. Chem. Phys.)](http://doi.org/10.5194/acp-13-7903-2013)    
+  "_Modelling and interpreting the isotopic composition of water vapour in convective updrafts_"
+
 ### kinematic model studies
 - [Gedzelman & Arnold 1994 (J. Geophys. Res. 99)](https://doi.org/10.1029%2F93JD03518)   
   "_Modeling the isotopic composition of precipitation_"
