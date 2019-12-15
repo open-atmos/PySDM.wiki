@@ -34,7 +34,8 @@
 - [Köhler 1936 (T.  Faraday  Soc. 32)](http://doi.org/10.1039/TF9363201152)
 
 ### 1940-s
-- [Schumann 1940 (QJRMS)](http://doi.org/10.1002/qj.49706628508)
+- [Schumann 1940 (QJRMS)](http://doi.org/10.1002/qj.49706628508)   
+  "_Theoretical aspects of the size distribution of fog particles_"
 - Langmuir 1944
 - [Howell 1949](http://doi.org/10.1175/1520-0469%281949%29006<0134:TGOCDI>2.0.CO;2)
 - [Kraus & Smith 1949 (Aust. J. Sci. Res.)](http://doi.org/10.1071/CH9490376)
