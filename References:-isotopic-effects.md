@@ -67,7 +67,7 @@
   "_Modelling and interpreting the isotopic composition of water vapour in convective updrafts_"
 
 ### kinematic model studies
-- [Gedzelman & Arnold 1994 (J. Geophys. Res. 99)](https://doi.org/10.1029%2F93JD03518)   
+- [Gedzelman & Arnold 1994 (J. Geophys. Res. 99)](https://doi.org/10.1029%2F93JD03518) [>cited by<](https://scholar.google.com/scholar?cites=12284424134241751815)    
   "_Modeling the isotopic composition of precipitation_"
 
 ### studies using WRF
