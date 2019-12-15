@@ -11,6 +11,8 @@
 ### early works 
 - Gilfilllan 1934 (J. Am. Chem. Soc. 56)   
   "_The isotopic composition of seawater_"
+- [Herzfeld & Teller 1938 (Phys. Rev. 54)](http://doi.org/10.1103/PhysRev.54.912)    
+  "_The  vapor  pressure  of  isotopes_"
 - [Urey, H.C. 1947 (J. Chem. Soc. 562)](http://doi.org/10.1039/JR9470000562)   
   "_The thermodynamic properties of isotopic substances_"
 - [Friedman 1953 (Geochim. Cosmochim. Acta 4)](https://doi.org/10.1016/0016-7037(53)90066-0)   
@@ -21,12 +23,16 @@
   "_On the use of tritium as a tracer for water in nature_"
 - [Picciotto et al. 1960 (Nature 187)](http://doi.org/10.1038/187857a0)   
   "_Isotopic composition and temperature of formation of Antarctic snows_"
+- [Bigeleisen 1961 (J. Chem. Phys. 34)](http://doi.org/10.1063/1.1701033)
+  "_Statistical mechanics of isotope effects on the thermodynamic properties of condensed systems_"
 - [Ehhalt et al. 1963 (J. Geophys. Res. 68)](https://doi.org/10.1029/JZ068i013p03775)   
   "_Deuterium and oxygen 18 in rainwater_"
 - [Eriksson 1965 (Tellus)](https://doi.org/10.1111/j.2153-3490.1965.tb00212.x)     
   "_Deuterium and oxygen 18 in precipitation and other natural waters, Some theoretical considerations_"
 - O’Neil 1968 (J. Chem. Phys. 72)    
   "_Hydrogen  and  oxygen  isotope  fractionation between ice and water_"
+- [Van Hook 1968 (J. Phys. Chem. 72)](http://doi.org/10.1021/j100850a028)    
+  "_Vapor  pressures  of  the  isotopic  waters  and ices_"
 
 ### Rayleigh distillation/fractionation - basics
 - [Rayleigh 1902 (Philos. Mag. 4)](https://doi.org/10.1080/14786440209462876)   
