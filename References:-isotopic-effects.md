@@ -1,3 +1,11 @@
+### reviews:
+- [Gourcy et al. 2005](https://doi.org/10.1007/1-4020-3023-1_4)   
+  "_Stable Oxygen and Hydrogen Isotopes in Precipitation_"
+- [Jozuel 2003](https://doi.org/10.1016/B0-08-043751-6/04040-8)    
+  "_Water Stable Isotopes: Atmospheric Composition and Applications in Polar Ice Core Studies_"
+- [Galewsky et al. 2016 (Rev. Geophys.)](http://doi.org/10.1002/2015RG000512)   
+  "_Stable isotopes in atmospheric water vapor and applications to the hydrologic cycle_"
+
 ### early works 
 - Gilfilllan 1934 (J. Am. Chem. Soc. 56)   
   "_The isotopic composition of seawater_"
@@ -17,12 +25,6 @@
   "_Deuterium and oxygen 18 in precipitation and other natural waters, Some theoretical considerations_"
 - O’Neil 1968 (J. Chem. Phys. 72)    
   "_Hydrogen  and  oxygen  isotope  fractionation between ice and water_"
-
-### reviews:
-- [Gourcy et al. 2005](https://doi.org/10.1007/1-4020-3023-1_4)   
-  "_Stable Oxygen and Hydrogen Isotopes in Precipitation_"
-- [Jozuel 2003](https://doi.org/10.1016/B0-08-043751-6/04040-8)    
-  "_Water Stable Isotopes: Atmospheric Composition and Applications in Polar Ice Core Studies_"
 
 ### Rayleigh distillation/fractionation - basics
 - [Rayleigh 1902 (Philos. Mag. 4)](https://doi.org/10.1080/14786440209462876)   
