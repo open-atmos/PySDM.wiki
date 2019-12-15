@@ -13,24 +13,39 @@
   "_Isotopic composition and temperature of formation of Antarctic snows_"
 - [Ehhalt et al. 1963 (J. Geophys. Res. 68)](https://doi.org/10.1029/JZ068i013p03775)   
   "_Deuterium and oxygen 18 in rainwater_"
-- [Dansgaard 1964 (Tellus 16)](https://doi.org/10.3402%2Ftellusa.v16i4.8993) [>cited by<](https://scholar.google.com/scholar?cites=9130404876064148996)   
-  "_Stable isotopes in precipitation_"
+
 - [Eriksson 1965 (Tellus)](https://doi.org/10.1111/j.2153-3490.1965.tb00212.x)     
   "_Deuterium and oxygen 18 in precipitation and other natural waters, Some theoretical considerations_"
 
 ### reviews:
 - [Gourcy et al. 2005](https://doi.org/10.1007/1-4020-3023-1_4)   
   "_Stable Oxygen and Hydrogen Isotopes in Precipitation_"
+- [Jozuel 2003](https://doi.org/10.1016/B0-08-043751-6/04040-8)    
+  "_Water Stable Isotopes: Atmospheric Composition and Applications in Polar Ice Core Studies_"
 
-### Rayleigh distillation/fractionation
+### Rayleigh distillation/fractionation - basics
 - [Rayleigh 1902 (Philos. Mag. 4)](https://doi.org/10.1080/14786440209462876)   
   "_On the distillation of binary mixtures_"
 
-### kinetic effects
-- Jouzel et al. 1980
-- Gedelzrnan & Lawrence 1982
+### Rayleigh distillation/fractionation - clouds & precip
+- [Dansgaard 1964 (Tellus 16)](https://doi.org/10.3402%2Ftellusa.v16i4.8993) [>cited by<](https://scholar.google.com/scholar?cites=9130404876064148996)   
+  "_Stable isotopes in precipitation_"- Aldaz and Deutsch, 1967
+- ? Dansgaard et al., 1973
+- ? Robin, 1977
+- [Gedzelman & Lawrence 1982 (J. Appl. Meteorol. 21)](https://doi.org/10.1175%2F1520-0450%281982%29021%3C1385%3ATICOCP%3E2.0.CO%3B2)    
+  "_The isotopic composition of cyclonic precipitation_"
+
+### kinetic effects - basics
+- [Merlivat 1978](https://doi.org/10.1063/1.436884)
+  "_Molecular diffusivities of water H2160, HD160, and H118 0  in gases_"
+
+### kinetic effects in ice formation
 - [Jouzel & Merlivat 1984 (J. Geophys. Res. 89)](http://doi.org/10.1029/JD089iD07p11749)   
   "_Deuterium and oxygen 18 in precipitation: Modeling of the isotopic effects during snow formation_"
+
+### kinetic effects in evaporation of water
+- Stewart 1975 (J. Geophys. Res 80) 
+  "_Stable isotope frationation due to evaporation and isotopic exchange of falling water drops: Application to atmospheric processes and evaporation of lakes_"
 
 ### radioactive
 - [Ehhalt 1971 (J. Geophys. Res. 76)](https://doi.org/10.1029%2FJC076i030p07351)   
@@ -51,8 +66,6 @@
   "_Radial and tangential variation of deuterium in hailstones_"
 - [Kennedy et al. 1979 (Water Res. Res. 15)](https://doi.org/10.1029/WR015i003p00687)   
   "_Variation of Rain Chemistry During Storms at Two Sites in Northern California_"
-- [Gedzelman & Lawrence 1982 (J. Appl. Meteorol. 21)](https://doi.org/10.1175%2F1520-0450%281982%29021%3C1385%3ATICOCP%3E2.0.CO%3B2)    
-  "_The isotopic composition of cyclonic precipitation_"
 - [Warburton & DeFelice 1986 (Atmos. Res., 20)](http://doi.org/10.1016/0169-8095(86)90004-9)   
   "_Oxygen isotopic composition of central Sierra Nevada precipitation, I. Identification of ice-phase water capture regions in winter storms_"
 - [Demoz et al. 1991 (Atmos. Res.)](http://doi.org/10.1016/0169-8095(91)90039-Y)   
