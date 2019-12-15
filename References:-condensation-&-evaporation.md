@@ -6,6 +6,7 @@
   cited by: [Google Scholar](https://scholar.google.com/scholar?cites=4225729678301466393)
 - [Vesala et al. 1997 (J. Aerosol Sci. 28(4))](http://doi.org/10.1016/S0021-8502%2896%2900461-2)
 - [Kostinski 2009 (Environ. Res. Lett. 4)](http://doi.org/10.1088/1748-9326/4/1/015005)
+- [Blossey et al. 2010 (J. Geophys. Res. 115)](http://doi.org/10.1029/2010JD014554)   
 - [Arabas & Pawlowska 2011 (Geosci. Model. Dev. 4)](http://doi.org/10.5194/gmd-4-15-2011)
 - [Baumgartner & Spichtinger 2018 (Theor. Comput. Fluid Dyn. 32(1))](http://doi.org/10.1007/s00162-017-0437-x)
 
