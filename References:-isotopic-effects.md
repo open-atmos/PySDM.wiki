@@ -72,7 +72,8 @@
 
 ### studies using WRF
 - Blossey et al. 2015
-- Moore et al. 2016
+- [Moore et al. 2016 (J. Geophys. Res.)](http://doi.org/10.1002/2015JD023763)    
+  "_Microphysical controls on the isotopic composition of wintertime orographic precipitation_"
 - [Lowenthal et al. 2016 (J. Atmos. Oceanic Tech.)](https://doi.org/10.1175/JTECH-D-15-0233.1)   
   "_Isotopic Fractionation in Wintertime Orographic Clouds_" 
 
