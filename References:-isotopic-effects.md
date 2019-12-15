@@ -11,6 +11,8 @@
   "_On the use of tritium as a tracer for water in nature_"
 - [Picciotto et al. 1960 (Nature 187)](http://doi.org/10.1038/187857a0)   
   "_Isotopic composition and temperature of formation of Antarctic snows_"
+- [Ehhalt et al. 1963 (J. Geophys. Res. 68)   
+  "_Deuterium and oxygen 18 in rainwater_"
 - [Dansgaard 1964 (Tellus 16)](https://doi.org/10.3402%2Ftellusa.v16i4.8993) [>cited by<](https://scholar.google.com/scholar?cites=9130404876064148996)   
   "_Stable isotopes in precipitation_"
 
@@ -21,6 +23,12 @@
 ### Rayleigh distillation/fractionation
 - [Rayleigh 1902 (Philos. Mag. 4)](https://doi.org/10.1080/14786440209462876)   
   "_On the distillation of binary mixtures_"
+
+### kinetic effects
+- Jouzel et al. 1980
+- Gedelzrnan & Lawrence 1982
+- [Jouzel & Merlivat 1984 (J. Geophys. Res. 89)](http://doi.org/10.1029/JD089iD07p11749)   
+  "_Deuterium and oxygen 18 in precipitation: Modeling of the isotopic effects during snow formation_"
 
 ### radioactive
 - [Ehhalt 1971 (J. Geophys. Res. 76)](https://doi.org/10.1029%2FJC076i030p07351)   
@@ -36,15 +44,13 @@
 - [Joussaume et al. 1984 (Nature 311)](http://doi.org/10.1038/311024a0)   
   "_A general circulation model of water isotope cycles in the atmosphere_"
 
-
+### ...
 - [Knight et al. 1975 (J. Atmos. Sci. 32)](https://doi.org/10.1175%2F1520-0469%281975%29032%3C1990%3ARATVOD%3E2.0.CO%3B2)   
   "_Radial and tangential variation of deuterium in hailstones_"
 - [Kennedy et al. 1979 (Water Res. Res. 15)](https://doi.org/10.1029/WR015i003p00687)   
   "_Variation of Rain Chemistry During Storms at Two Sites in Northern California_"
 - [Gedzelman & Lawrence 1982 (J. Appl. Meteorol. 21)](https://doi.org/10.1175%2F1520-0450%281982%29021%3C1385%3ATICOCP%3E2.0.CO%3B2)    
   "_The isotopic composition of cyclonic precipitation_"
-- [Jouzel & Merlivat 1984 (J. Geophys. Res. 89)](http://doi.org/10.1029/JD089iD07p11749)   
-  "_Deuterium and oxygen 18 in precipitation: Modeling of the isotopic effects during snow formation_"
 - [Warburton & DeFelice 1986 (Atmos. Res., 20)](http://doi.org/10.1016/0169-8095(86)90004-9)   
   "_Oxygen isotopic composition of central Sierra Nevada precipitation, I. Identification of ice-phase water capture regions in winter storms_"
 - [Demoz et al. 1991 (Atmos. Res.)](http://doi.org/10.1016/0169-8095(91)90039-Y)   
