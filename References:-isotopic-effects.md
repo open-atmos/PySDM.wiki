@@ -1,4 +1,10 @@
 ### chronologically 
+- Gilfilllan 1934 (J. Am. Chem. Soc. 56)
+  "_The isotopic composition of seawater_"
+- [Urey, H.C. 1947 (J. Chem. Soc. 562)](http://doi.org/10.1039/JR9470000562)
+  "_The thermodynamic properties of isotopic substances_"
+- [Friedman 1953 (Geochim. Cosmochim. Acta 4)](https://doi.org/10.1016/0016-7037(53)90066-0)
+  "_Deuterium content of natural waters and other substances_"
 - [Dansgaard 1953 (Tellus 5)](https://doi.org/10.3402%2Ftellusa.v5i4.8697) [>cited by<](https://scholar.google.com/scholar?cites=1781955734696143519)    
   "_The abundance of O^18 in atmospheric water and water vapour_"
 - [Bolin 1959 (Proc. 2nd UN Intl. Conf. Peaceful Uses of Atomic Energy)](https://www.osti.gov/biblio/4290366)      
@@ -31,6 +37,8 @@
   "_Isotopic fractionation of water during evaporation_"
 - [Ehhalt et al. 2005 (J. Geophys. Res. 110)](https://doi.org/10.1029%2F2004JD005569)   
   "_Vertical profiles of HDO/H2O in the troposphere_"
+- [Gourcy et al. 2005](https://doi.org/10.1007/1-4020-3023-1_4)   
+  "_Stable Oxygen and Hydrogen Isotopes in Precipitation_"
 - [Smith et al. 2006 (Geophys. Res. Lett. 33)](http://doi.org/10.1029/2005GL024078)   
   "_Role of deep convection in establishing the isotopic composition of
 water vapor in the tropical transition layer_"
