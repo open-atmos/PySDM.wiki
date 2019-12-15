@@ -11,7 +11,7 @@
   "_On the use of tritium as a tracer for water in nature_"
 - [Picciotto et al. 1960 (Nature 187)](http://doi.org/10.1038/187857a0)   
   "_Isotopic composition and temperature of formation of Antarctic snows_"
-- [Ehhalt et al. 1963 (J. Geophys. Res. 68)   
+- [Ehhalt et al. 1963 (J. Geophys. Res. 68)](https://doi.org/10.1029/JZ068i013p03775)   
   "_Deuterium and oxygen 18 in rainwater_"
 - [Dansgaard 1964 (Tellus 16)](https://doi.org/10.3402%2Ftellusa.v16i4.8993) [>cited by<](https://scholar.google.com/scholar?cites=9130404876064148996)   
   "_Stable isotopes in precipitation_"
