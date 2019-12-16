@@ -18,6 +18,8 @@
   "_Isotopic composition and temperature of formation of Antarctic snows_"
 - [Fletcher 1961 (Science 134)](https://doi.org/10.1126/science.134.3476.361)   
   "_Freezing Nuclei, Meteors, and Rainfall_"
+- [Davis, M.H. and Sartor, J.D. 1967 (Nature 215)](https://doi.org/10.1038/2151371a0)   
+  "_Theoretical Collision Efficiencies for Small Cloud Droplets in Stokes Flow_"
 
 ### 1970-s
 - [Schnell & Vali 1972 (Nature 236)](https://doi.org/10.1038/236163a0)
