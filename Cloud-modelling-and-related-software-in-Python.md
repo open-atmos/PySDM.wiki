@@ -1,0 +1,4 @@
+- PyCLES: https://github.com/pressel/pycles
+- MetPy: https://unidata.github.io/MetPy/
+- pyrcel: https://pyrcel.readthedocs.io/
+- py-cloud-parcel-model: https://github.com/emmasimp/py-cloud-parcel-model
