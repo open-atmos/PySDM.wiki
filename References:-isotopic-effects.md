@@ -29,6 +29,8 @@
   "_Deuterium and oxygen 18 in rainwater_"
 - [Eriksson 1965 (Tellus)](https://doi.org/10.1111/j.2153-3490.1965.tb00212.x)     
   "_Deuterium and oxygen 18 in precipitation and other natural waters, Some theoretical considerations_"
+- [Merlivat & Nief 1967](https://doi.org/10.1111/j.2153-3490.1967.tb01465.x)   
+  "_Fractionnement isotopique lors des changements d‘état solide‐vapeur et liquide‐vapeur de l'eau à des températures inférieures à 0°C_"
 - O’Neil 1968 (J. Chem. Phys. 72)    
   "_Hydrogen  and  oxygen  isotope  fractionation between ice and water_"
 - [Van Hook 1968 (J. Phys. Chem. 72)](http://doi.org/10.1021/j100850a028)    
