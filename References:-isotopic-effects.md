@@ -81,6 +81,11 @@
 - [Tsai et al. 2019 (Atmos. Chem. Phys. 19)](https://doi.org/10.5194/acp-19-1753-2019)   
   "_Kinetic mass-transfer calculation of water isotope fractionation due to cloud microphysics in a regional meteorological model_"
 
+### studies using COSMOiso
+- [Pfahl et al. 2012 (Atmos. Chem. Phys. 12)](https://doi.org/10.5194/acp-12-1629-2012)    
+  "_The  isotopic  composition of precipitation from a winter storm – a case study with the
+limited-area model COSMOiso_"
+
 ### GCM studies
 - [Joussaume et al. 1984 (Nature 311)](http://doi.org/10.1038/311024a0)   
   "_A general circulation model of water isotope cycles in the atmosphere_"
