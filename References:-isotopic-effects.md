@@ -5,6 +5,9 @@
   "_Isotopes in cloud physics: multiphase and multistage condensation processes_"
 - [Jozuel 2003](https://doi.org/10.1016/B0-08-043751-6/04040-8)    
   "_Water Stable Isotopes: Atmospheric Composition and Applications in Polar Ice Core Studies_"
+- [Yoshimura 2015 (J. Meteorol. Soc. Japan 93)](https://doi.org/10.2151/jmsj.2015-036)   
+  "_Stable water isotopes in climatology, meteorology, and hydrology: A review_"
+
 - [Galewsky et al. 2016 (Rev. Geophys.)](http://doi.org/10.1002/2015RG000512)   
   "_Stable isotopes in atmospheric water vapor and applications to the hydrologic cycle_"
 
