@@ -47,6 +47,8 @@
   "_On a relationship between air temperature and oxygen isotope ratio of snow and firn in the south pole region_"
 - [Gedzelman & Lawrence 1982 (J. Appl. Meteorol. 21)](https://doi.org/10.1175%2F1520-0450%281982%29021%3C1385%3ATICOCP%3E2.0.CO%3B2)    
   "_The isotopic composition of cyclonic precipitation_"
+- [Yoshimura et al. 2003 (J. Geophys. Res. 108)](http://doi.org/10.1029/2003JD003477)   
+  "_A quantitative analysis of short-term 18O variability with a Rayleigh-type isotope circulation model_"
 
 ### kinetic effects - basics
 - [Merlivat 1978](https://doi.org/10.1063/1.436884)
