@@ -28,6 +28,8 @@
 - [Abade et al. 2018 (J. Atmosf. Sci. 75(10))](https://doi.org/10.1175/JAS-D-18-0078.1)
 - [Li et al. 2019 (Atmos. Chem. Phys. 19)](http://doi.org/10.5194/acp-19-639-2019)
 - [Chandrakar et al. 2019 (J. Fluid Mech.)](https://doi.org/10.1017/jfm.2019.895)
+- [Chandrakar et al. 2019 (QJRMS)](https://doi.org/10.1002/qj.3692)   
+  "_Droplet size distributions in turbulent clouds: experimental evaluation of theoretical distributions_"
 
 ### ventilation:
 - [Abraham 1968 (J. Atmos. Sci. 25)](https://doi.org/10.1175/1520-0469%281968%29025%3C0076:APIOTS%3E2.0.CO;2)   
@@ -45,6 +47,8 @@
 - [Wood et al. 2002](https://doi.org/10.1175/1520-0469%282002%29059%3C2681:HIITSR%3E2.0.CO;2)
 - [Baumgartner and Spichtinger 2018](https://doi.org/10.5194/acp-18-2525-2018)
 - [Yang_et_al_2018 (Atmos. Chem. Phys. 18)](http://doi.org/10.5194/acp-18-7313-2018)
+- [Chandrakar et al. 2019 (QJRMS)](https://doi.org/10.1002/qj.3692)   
+  "_Droplet size distributions in turbulent clouds: experimental evaluation of theoretical distributions_"
 
 ### Hoppel gap:
 - [Hoppel et al. 1990 (J. Geophys. Res., 95)](http://doi.org/10.1029/JD095iD04p03659)
