@@ -41,6 +41,8 @@
 ### Rayleigh distillation/fractionation - clouds & precip
 - [Dansgaard 1964 (Tellus 16)](https://doi.org/10.3402%2Ftellusa.v16i4.8993) [>cited by<](https://scholar.google.com/scholar?cites=9130404876064148996)   
   "_Stable isotopes in precipitation_"
+- [Aldaz & Deutsch 1967](https://doi.org/10.1016/0012-821X(67)90047-7)   
+  "_On a relationship between air temperature and oxygen isotope ratio of snow and firn in the south pole region_"
 - [Gedzelman & Lawrence 1982 (J. Appl. Meteorol. 21)](https://doi.org/10.1175%2F1520-0450%281982%29021%3C1385%3ATICOCP%3E2.0.CO%3B2)    
   "_The isotopic composition of cyclonic precipitation_"
 
@@ -74,6 +76,8 @@
   "_Microphysical controls on the isotopic composition of wintertime orographic precipitation_"
 - [Lowenthal et al. 2016 (J. Atmos. Oceanic Tech.)](https://doi.org/10.1175/JTECH-D-15-0233.1)   
   "_Isotopic Fractionation in Wintertime Orographic Clouds_" 
+- [Tsai et al. 2019 (Atmos. Chem. Phys. 19)](https://doi.org/10.5194/acp-19-1753-2019)   
+  "_Kinetic mass-transfer calculation of water isotope fractionation due to cloud microphysics in a regional meteorological model_"
 
 ### GCM studies
 - [Joussaume et al. 1984 (Nature 311)](http://doi.org/10.1038/311024a0)   
