@@ -26,6 +26,8 @@
 - [Hallett & Mossop 1974 (Nature 249)](https://doi.org/10.1038/249026a0)
 
 ### 1980-s
+- [Joussaume et al. 1984 (Nature 311)](https://doi.org/10.1038/311024a0)   
+  "_A general circulation model of water isotope cycles in the atmosphere_"
 - [Coakley et al. 1987 (Science 237)](https://doi.org/10.1126/science.237.4818.1020)
 - [Charlson et al. 1987 (Nature 326)](https://doi.org/10.1038/326655a0)
 - [Albrecht 1989 (Science 245)](https://doi.org/10.1126/science.245.4923.1227)
