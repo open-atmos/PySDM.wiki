@@ -84,6 +84,8 @@
 ### GCM studies
 - [Joussaume et al. 1984 (Nature 311)](http://doi.org/10.1038/311024a0)   
   "_A general circulation model of water isotope cycles in the atmosphere_"
+- [Lee et al. 2007 (J. Geophys. Res. 112)](https://doi.org/10.1029/2006JD007657)
+  "_Analysis of the global distribution of water isotopes using the NCAR atmospheric  general  circulation  model_"
 
 ### ...
 - [Knight et al. 1975 (J. Atmos. Sci. 32)](https://doi.org/10.1175%2F1520-0469%281975%29032%3C1990%3ARATVOD%3E2.0.CO%3B2)   
