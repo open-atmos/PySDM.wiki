@@ -49,7 +49,10 @@
 - [Frank 1950 (Proc. Royal Soc. A)](http://doi.org/10.1098/rspa.1950.0080)
 - [Anderson & Gustafson 1951](https://apps.dtic.mil/docs/citations/ADA374155)     
   "_Operation Greenhouse: Scientific Director’s Report, Annex 4.1, Cloud Studies_"
-
+- [Ludlam 1951 (QJRMS 77)](https://doi.org/10.1002/qj.49707733306)   
+  "_The production of showers by the coalescence of cloud droplets_"
+- [Ludlam 1952 (QJRMS 78)](http://doi.org/10.1002/qj.49707833805)   
+  "_The production of showers by the growth of ice particles_"
 - [Squires 1952 (Aust. J. Sci. Res)](http://doi.org/10.1071/CH9520059)
 - [Ludlam & Mason 1957 (volume 10/48 of "Encyclopedia of Physics")](http://doi.org/10.1007/978-3-642-45881-1_9)
 - [Twomey 1959 (Pure Appl. Geophys.)](http://doi.org/10.1007/BF01993560)
