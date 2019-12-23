@@ -1,6 +1,12 @@
-### drop growth equation
+### saturation balance equation
+- [Squires 1952a (Austral. J. Sci. Res. 5)](http://doi.org/10.1071/CH9520059)   
+  "_The Growth of Cloud Drops by Condensation. I. General Characteristics_"
+- [Srivastava 1989 (J. Atmos. Sci. 46)](http://doi.org/10.1175/1520-0469%281989%29046%3C0869%3AGOCDBC%3E2.0.CO%3B2)   
+  "_ Growth Of Cloud Drops by Condensation: A Criticism of Currently Accepted Theory and a New Approach _"
+- [Srivastava 1991 (J. Atmos. Sci. 48(13)](http://doi.org/10.1175/1520-0469%281991%29048<1596%3AGOCDBC>2.0.CO%3B2)   
+  "_Growth of Cloud Drops by Condensation: Effect of Surface Tension on the Dispersion of Drop Sizes _"
 
-### droplet heat budget, droplet temperatures:
+### drop growth equation, droplet heat budget, droplet temperatures:
 - [Young 1974 (J. Atmos. Sci. 31)](http://doi.org/10.1175/1520-0469%281974%29031<1735%3AANSOWO>2.0.CO%3B2)
 - [Loyalka & Park 1988 (J. Colloid Int. Surf. 125(2))](https://doi.org/10.1016/0021-9797%2888%2990038-0)
   cited by: [Google Scholar](https://scholar.google.com/scholar?cites=4225729678301466393)
