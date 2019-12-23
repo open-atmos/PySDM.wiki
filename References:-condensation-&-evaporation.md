@@ -101,6 +101,10 @@
 - [Korhonen et al. 2005 (Atmos. Chem. Phys. 5)](https://doi.org/10.5194/acp-5-2561-2005) cited by: [Google Scholar](https://scholar.google.com/scholar?cites=5294110067455422572)
 - [Arabas & Pawlowska 2011 (Geosci. Model. Dev. 4)](http://doi.org/10.5194/gmd-4-15-2011) cited by: [Google Scholar](https://scholar.google.com/scholar?cites=16043580460518615487)
 
+### Eulerian spectrum discretisation issues in condensation/evaporation:
+- [Liu et al. 1997 (J. Atmos. Sci.)](https://doi.org/10.1175/1520-0469%281997%29054%3C2493:VOMFCO%3E2.0.CO;2)   
+  "_Variational Optimization Method for Calculation of Cloud Drop Growth in an Eulerian Drop-Size Framework_"
+
 ### spurious supersaturation (numerics):
 - [Stevens et al. 1996 (Mon. Wea. Rev. 124)](http://doi.org/10.1175/1520-0493%281996%29124%3C1034:TSPOCE%3E2.0.CO;2)
 - [Jeffery & Reiser 2006 (J. Atmos. Sci. (63(11)))](http://doi.org/10.1175/JAS3760.1)
