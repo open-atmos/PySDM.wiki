@@ -25,6 +25,8 @@
 - [Unterstrasser 2014](https://doi.org/10.1002/2013JD021418)
 - [Unterstrasser 2016 (Atmos. Chem. Phys.)](http://doi.org/10.5194/acp-16-2059-2016)
 - [Brdar & Seifert 2018](https://doi.org/10.1002/2017MS001167)
+- [Shima et al. 2019 (Geosci. Model Dev. Discuss)](https://doi.org/10.5194/gmd-2019-294)   
+  "_Predicting the morphology of ice particles in deep convection usingthe super-droplet method: development and evaluation ofSCALE-SDM 0.2.5-2.2.0/2.2.1_"
 
 ### rain-only particle-based simulations:
 - [Naumann & Seifert 2015](http://doi.org/10.1002/2015MS000456)
