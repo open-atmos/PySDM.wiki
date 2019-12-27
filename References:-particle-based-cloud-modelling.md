@@ -19,6 +19,12 @@
 - [Hoffmann & Feingold 2019 (J. Atmos. Sci.)](http://doi.org/10.1175/JAS-D-18-0318.1)
 
 ### particle-based ice-/mixed-phase:
+- [Jensen & Pfister 2004 (J. Geophys. Res. 109)](http://doi.org/10.1029/2003JD004022)   
+  "_Transport and freeze‐drying in the tropical tropopause layer_"
+- [Paoli et al. 2004 (J. Fluid Mech. 502)](https://doi.org/10.1017/S0022112003007808)   
+  "_Contrail formation in aircraft wakes_"
+- [Shirgaonkar & Lele 2006](https://doi.org/10.2514/6.2006-1414)   
+  "_Large Eddy Simulation of Early Stage Contrails: Effect of Atmospheric Properties_"
 - [Sölch & Kärcher 2010](https://doi.org/10.1002/qj.689)
 - [Sölch & Kärcher 2011](https://doi.org/10.1002/qj.764)
 - [Unterstrasser & Sölch 2014](http://doi.org/10.5194/gmd-7-695-2014)
