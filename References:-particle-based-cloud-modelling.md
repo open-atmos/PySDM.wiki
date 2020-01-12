@@ -1,6 +1,6 @@
 ### early mentions of super-particle / particle-in-cell techniques in atmos. modelling
 - [Zannetti 1983 (Appl. Math. Modelling 8)](https://doi.org/10.1016/0307-904X(84)90088-X)   
-  "__New Monte Carlo scheme for simulating Lagranian particle diffusion with wind shear effects"
+  "_New Monte Carlo scheme for simulating Lagranian particle diffusion with wind shear effects_"
 - [Collett & Oduyemi 1997 (Meteorol. Appl.)](https://doi.org/10.1017/S1350482797000455)   
   "_Air quality modelling: a technical review of mathematical approaches_"
 
