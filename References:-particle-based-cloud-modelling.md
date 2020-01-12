@@ -1,3 +1,9 @@
+### early mentions of super-particle / particle-in-cell techniques in atmos. modelling
+- [Zannetti 1983 (Appl. Math. Modelling 8)](https://doi.org/10.1016/0307-904X(84)90088-X)   
+  "__New Monte Carlo scheme for simulating Lagranian particle diffusion with wind shear effects"
+- [Collett & Oduyemi 1997 (Meteorol. Appl.)](https://doi.org/10.1017/S1350482797000455)   
+  "_Air quality modelling: a technical review of mathematical approaches_"
+
 ### 2D warm particle-based cloud simulations (condensation only)
 - [Andrejczuk et al. 2008 (J. Geophys. Res. (113))](http://dx.doi.org/10.1029/2007JD009445) 
 
