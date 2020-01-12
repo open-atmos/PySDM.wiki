@@ -1,3 +1,7 @@
+### particle-in-cell approach
+- [Lange 1978 (J. Appl. Meteorol. 17)](https://doi.org/10.1175/1520-0450(1978)017%3C0320:ATDPIC%3E2.0.CO;2)   
+  "_ADPIC—A Three-Dimensional Particle-in-Cell Model for the Dispersal of Atmospheric Pollutants and its Comparison to Regional Tracer Studies_"
+
 ### early mentions of super-particle / particle-in-cell techniques in atmos. modelling
 - [Zannetti 1983 (Appl. Math. Modelling 8)](https://doi.org/10.1016/0307-904X(84)90088-X)   
   "_New Monte Carlo scheme for simulating Lagranian particle diffusion with wind shear effects_"
