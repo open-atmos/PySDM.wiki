@@ -1,2 +1,6 @@
 - sol-gel transition
 - fog
+- ouzo
+- Venus
+- one of stat-phys papers (Williams & Wojtowicz '82, Provata & Nicolis, Wu & McFarquhar '18)
+- 
