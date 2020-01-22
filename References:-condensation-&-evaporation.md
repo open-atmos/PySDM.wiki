@@ -105,6 +105,11 @@
 - [Liu et al. 1997 (J. Atmos. Sci.)](https://doi.org/10.1175/1520-0469%281997%29054%3C2493:VOMFCO%3E2.0.CO;2)   
   "_Variational Optimization Method for Calculation of Cloud Drop Growth in an Eulerian Drop-Size Framework_"
 
+### analytical solutions for drop growth:
+- [Loyalka & Park 1988 (J. Colloid Int. Surf. 125(2))](https://doi.org/10.1016/0021-9797%2888%2990038-0)
+  cited by: [Google Scholar](https://scholar.google.com/scholar?cites=4225729678301466393)
+- Rogers & Yau
+
 ### spurious supersaturation (numerics):
 - [Stevens et al. 1996 (Mon. Wea. Rev. 124)](http://doi.org/10.1175/1520-0493%281996%29124%3C1034:TSPOCE%3E2.0.CO;2)
 - [Jeffery & Reiser 2006 (J. Atmos. Sci. (63(11)))](http://doi.org/10.1175/JAS3760.1)
