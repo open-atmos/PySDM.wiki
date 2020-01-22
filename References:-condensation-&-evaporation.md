@@ -20,6 +20,8 @@
 - [Arenberg 1939 (J. Atmos. Sci.)](http://doi.org/10.1175/1520-0477-20.10.444) cited by: [Google Scholar](https://scholar.google.com/scholar?cites=8244002676805439446)
 - [Sommeria & Deardorff 1977 (J. Atmos. Sci. 34(2))](https://doi.org/10.1175/1520-0469%281977%29034%3C0344:SSCIMO%3E2.0.CO;2)
 - [Clark & Hall 1979 (J. Atmos. Sci. 36(3))](http://doi.org/10.1175/1520-0469%281979%29036<0470:ANEOSC>2.0.CO;2)
+- [Brock 1982 (Aerosol Sci. Tech. 2)](http://doi.org/10.1080/02786828308958617)   
+  "_New Aspects of Aerosol Growth Processes_"
 - [Politovich & Cooper 1988 (J. Atmos. Sci.)](https://doi.org/10.1175/1520-0469%281988%29045%3C1651:VOTSIC%3E2.0.CO;2)
 - [Srivastava 1989 (J. Atmos. Sci. 46(7))](http://doi.org/10.1175/1520-0469%281989%29046<0869%3AGOCDBC>2.0.CO%3B2)
 - [Kulmala et al. 1997 (J. Aerosol Sci.)](https://doi.org/10.1016/S0021-8502(97)00015-3)
@@ -106,6 +108,8 @@
   "_Variational Optimization Method for Calculation of Cloud Drop Growth in an Eulerian Drop-Size Framework_"
 
 ### analytical solutions for drop growth:
+- [Brock 1982 (Aerosol Sci. Tech. 2)](http://doi.org/10.1080/02786828308958617)   
+  "_New Aspects of Aerosol Growth Processes_"
 - [Loyalka & Park 1988 (J. Colloid Int. Surf. 125(2))](https://doi.org/10.1016/0021-9797%2888%2990038-0)
   cited by: [Google Scholar](https://scholar.google.com/scholar?cites=4225729678301466393)
 - Rogers & Yau
