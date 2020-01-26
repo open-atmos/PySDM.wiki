@@ -14,6 +14,7 @@
 - [Kostinski 2009 (Environ. Res. Lett. 4)](http://doi.org/10.1088/1748-9326/4/1/015005)
 - [Blossey et al. 2010 (J. Geophys. Res. 115)](http://doi.org/10.1029/2010JD014554)   
 - [Arabas & Pawlowska 2011 (Geosci. Model. Dev. 4)](http://doi.org/10.5194/gmd-4-15-2011)
+- [Vié et al. 2013 (Flow Turbulence Combust.)](http://doi.org/10.1007/s10494-012-9440-x)
 - [Baumgartner & Spichtinger 2018 (Theor. Comput. Fluid Dyn. 32(1))](http://doi.org/10.1007/s00162-017-0437-x)
 
 ### supersaturation fluctuations, stochastic condensation:
