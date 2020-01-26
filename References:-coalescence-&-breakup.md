@@ -20,6 +20,13 @@
 - [Scott 1968 (J. Atmos. Sci. 25)](http://doi.org/10.1175/1520-0469%281968%29025<0054%3AASOCDC>2.0.CO%3B2)
 - [Hansen 2018 (Chapter 8 in "Statistical Physics of Nanoparticles in the Gas Phase")](http://doi.org/10.1007/978-3-319-90062-9_8)
 
+### sol-gel transition (and limits of Smoluchowski eq.):
+- [Alfonso et al. 2008 (ACP 8)](https://doi.org/10.5194/acp-8-969-2008)    
+  "_The validity of the kinetic collection equation revisited_"
+- [Pumir and Wilkinson 2016 (Annual Review of Condensed Matter Physics)](https://doi.org/10.1146/annurev-conmatphys-031115-011538)
+- [Dziekan & Pawlowska 2017 (Atmos. Chem. Phys. 17)](https://doi.org/10.5194/acp-17-13509-2017)
+  cited by: [Google Scholar](https://scholar.google.com/scholar?cites=15504419771565371026)
+
 ### breakup:
 - [Provata & Nicolis 1994 (J. Stat. Phys. 74)](http://doi.org/10.1007/BF02186807)
 - [Szakáll & Urbich 2018 (Atmos. Res. 213)](http://doi.org/10.1016/j.atmosres.2018.05.007)
