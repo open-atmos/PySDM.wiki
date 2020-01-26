@@ -54,5 +54,7 @@
 - [Ludlam 1952 (QJRMS 78)](http://doi.org/10.1002/qj.49707833805)   
   "_The production of showers by the growth of ice particles_"
 - [Squires 1952 (Aust. J. Sci. Res)](http://doi.org/10.1071/CH9520059)
+- [Saffman & Turner 1956 (J. Fluid Mech. 1)](https://doi.org/10.1017/S0022112056000020)   
+  "_On the collision of drops in turbulent clouds_"
 - [Ludlam & Mason 1957 (volume 10/48 of "Encyclopedia of Physics")](http://doi.org/10.1007/978-3-642-45881-1_9)
 - [Twomey 1959 (Pure Appl. Geophys.)](http://doi.org/10.1007/BF01993560)
