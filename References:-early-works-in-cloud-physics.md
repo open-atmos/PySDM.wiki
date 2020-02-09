@@ -25,6 +25,8 @@
 - [Wegener 1911 ("Thermodynamik der Atmosphäre")](http://www.worldcat.org/oclc/39667532)
 - [Berget 1914 ("Les problèmes de l'atmosphère")](https://archive.org/details/lesproblmesdela00berggoog/page/n10)
 - [Rudzki 1917 ("Zasady Meteorologii")](http://pbc.gda.pl/dlibra/docmetadata?id=18434)
+- [Dines 1917 (QJRMS 43)](https://doi.org/10.1002/qj.49704318203)   
+  "_The heat balance of the atmosphere_"
 - [Richardson 1919 (Proc. Roy. Soc. London)](https://doi.org/10.1098/rspa.1919.0035)    
   "_Measurement of water in clouds_"
 
