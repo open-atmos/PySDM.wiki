@@ -120,3 +120,7 @@
 - [Jeffery & Reiser 2006 (J. Atmos. Sci. (63(11)))](http://doi.org/10.1175/JAS3760.1)
 - [Grabowski & Morrison 2008 (Mon. Wea. Rev. 136(3))](http://doi.org/10.1175/2007MWR2283.1)
 - [Hoffmann 2016 (Mon. Wea. Rev. 144(1))](http://doi.org/10.1175/MWR-D-15-0234.1)
+
+### timescales:
+- [Saito et al. 2019 (J. Fluid Mech. 880)](https://doi.org/10.1017/jfm.2019.775)      
+  "_A new time scale for turbulence modulation by particles_"
