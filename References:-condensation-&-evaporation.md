@@ -105,8 +105,7 @@
 - [Arabas & Pawlowska 2011 (Geosci. Model. Dev. 4)](http://doi.org/10.5194/gmd-4-15-2011) cited by: [Google Scholar](https://scholar.google.com/scholar?cites=16043580460518615487)
 
 ### Eulerian spectrum discretisation issues in condensation/evaporation:
-- [Liu et al. 1997 (J. Atmos. Sci.)](https://doi.org/10.1175/1520-0469%281997%29054%3C2493:VOMFCO%3E2.0.CO;2)   
-  "_Variational Optimization Method for Calculation of Cloud Drop Growth in an Eulerian Drop-Size Framework_"
+see [MPyDATA wiki](https://github.com/atmos-cloud-sim-uj/MPyDATA/wiki/References/_edit#upwind-mpdata-and-other-transport-solvers-for-condensational-growth)
 
 ### analytical solutions for drop growth:
 - [Brock 1982 (Aerosol Sci. Tech. 2)](http://doi.org/10.1080/02786828308958617)   
