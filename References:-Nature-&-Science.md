@@ -6,6 +6,8 @@
 
 ### 1930-s
 - [Hogg 1931 (Nature 128)](http://doi.org/10.1038/128908b0)
+- [Banerji & Lele 1932 (Nature 130)](https://doi.org/10.1038/130998b0)   
+  "_Electric Charges on Rain Drops_"
 
 ### 1940-s
 - [Schaefer 1946 (Science 104)](https://doi.org/10.1126/science.104.2707.457)
