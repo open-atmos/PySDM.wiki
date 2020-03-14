@@ -23,3 +23,9 @@
 - [Schmeller & Geresdi 2019](http://doi.org/10.1016/j.atmosenv.2018.10.064) 
 - [Bohrer & Knoth 2019](http://ww2.ii.uj.edu.pl/~arabas/workshop_2019/files/poster_Bohrer.pdf)
 - [KiD-A](http://appconv.metoffice.com/kid_a_intercomparison/kid_a/kida_setup.html)
+
+### other 2D kinematic setups:
+- [Gedzelman & Arnold 1994 (J. Geophys. Res. 99)](https://doi.org/10.1029%2F93JD03518) [>cited by<](https://scholar.google.com/scholar?cites=12284424134241751815)    
+  "_Modeling the isotopic composition of precipitation_"
+
+### single-column setups:
