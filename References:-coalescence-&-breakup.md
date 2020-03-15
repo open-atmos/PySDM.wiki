@@ -28,6 +28,8 @@
   cited by: [Google Scholar](https://scholar.google.com/scholar?cites=15504419771565371026)
 
 ### breakup:
+- [Magarvey & Taylor 1956 (J. Appl. Phys. 27)](http://doi.org/10.1063/1.1722216)   
+  "_Free Fall Breakup of Large Drops_"
 - [Provata & Nicolis 1994 (J. Stat. Phys. 74)](http://doi.org/10.1007/BF02186807)
 - [Szakáll & Urbich 2018 (Atmos. Res. 213)](http://doi.org/10.1016/j.atmosres.2018.05.007)
 
