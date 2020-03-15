@@ -43,20 +43,27 @@
 - [Schumann 1940 (QJRMS)](http://doi.org/10.1002/qj.49706628508)   
   "_Theoretical aspects of the size distribution of fog particles_"
 - Langmuir 1944
-- [Howell 1949](http://doi.org/10.1175/1520-0469%281949%29006<0134:TGOCDI>2.0.CO;2)
-- [Kraus & Smith 1949 (Aust. J. Sci. Res.)](http://doi.org/10.1071/CH9490376)
+- [Howell 1949](http://doi.org/10.1175/1520-0469%281949%29006<0134:TGOCDI>2.0.CO;2)   
+  "_The growth of cloud drops in uniformly cooled air_"
+- [Kraus & Smith 1949 (Aust. J. Sci. Res.)](http://doi.org/10.1071/CH9490376)   
+  "_Theoretical Aspects of Cloud Drop Distributions_"
 
 ### 1950-s
-- [Tsuji 1950 (J. Meteorol. Soc. Jpn Ser. II 28)](https://doi.org/10.2151/jmsj1923.28.4_122)
-- [Frank 1950 (Proc. Royal Soc. A)](http://doi.org/10.1098/rspa.1950.0080)
+- [Tsuji 1950 (J. Meteorol. Soc. Jpn Ser. II 28)](https://doi.org/10.2151/jmsj1923.28.4_122)   
+  "_On the Growth of Cloud Particles and the Degree of Supersaturation in Convective Clouds_"
+- [Frank 1950 (Proc. Royal Soc. A)](http://doi.org/10.1098/rspa.1950.0080)   
+  "_Radially symmetric phase growth controlled by diffusion_"
 - [Anderson & Gustafson 1951](https://apps.dtic.mil/docs/citations/ADA374155)     
   "_Operation Greenhouse: Scientific Director’s Report, Annex 4.1, Cloud Studies_"
 - [Ludlam 1951 (QJRMS 77)](https://doi.org/10.1002/qj.49707733306)   
   "_The production of showers by the coalescence of cloud droplets_"
 - [Ludlam 1952 (QJRMS 78)](http://doi.org/10.1002/qj.49707833805)   
   "_The production of showers by the growth of ice particles_"
-- [Squires 1952 (Aust. J. Sci. Res)](http://doi.org/10.1071/CH9520059)
+- [Squires 1952 (Aust. J. Sci. Res)](http://doi.org/10.1071/CH9520059)   
+  "_The Growth of Cloud Drops by Condensation. I. General Characteristics_"
 - [Saffman & Turner 1956 (J. Fluid Mech. 1)](https://doi.org/10.1017/S0022112056000020)   
   "_On the collision of drops in turbulent clouds_"
-- [Ludlam & Mason 1957 (volume 10/48 of "Encyclopedia of Physics")](http://doi.org/10.1007/978-3-642-45881-1_9)
-- [Twomey 1959 (Pure Appl. Geophys.)](http://doi.org/10.1007/BF01993560)
+- [Ludlam & Mason 1957 (volume 10/48 of "Encyclopedia of Physics")](http://doi.org/10.1007/978-3-642-45881-1_9)   
+  "_The Physics of Clouds_"
+- [Twomey 1959 (Pure Appl. Geophys.)](http://doi.org/10.1007/BF01993560)   
+  "_The nuclei of natural cloud formation part II: The supersaturation in natural clouds and the variation of cloud droplet concentration_"
