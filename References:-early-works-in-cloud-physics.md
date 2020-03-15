@@ -57,13 +57,19 @@
   "_Operation Greenhouse: Scientific Director’s Report, Annex 4.1, Cloud Studies_"
 - [Ludlam 1951 (QJRMS 77)](https://doi.org/10.1002/qj.49707733306)   
   "_The production of showers by the coalescence of cloud droplets_"
+- [Havens 1952](https://apps.dtic.mil/dtic/tr/fulltext/u2/006880.pdf)     
+  "_History of Project Cirrus_"
 - [Ludlam 1952 (QJRMS 78)](http://doi.org/10.1002/qj.49707833805)   
   "_The production of showers by the growth of ice particles_"
 - [Squires 1952 (Aust. J. Sci. Res)](http://doi.org/10.1071/CH9520059)   
   "_The Growth of Cloud Drops by Condensation. I. General Characteristics_"
+- [Magarvey & Taylor 1956 (J. Appl. Phys. 27)](http://doi.org/10.1063/1.1722216)   
+  "_Free Fall Breakup of Large Drops_"
 - [Saffman & Turner 1956 (J. Fluid Mech. 1)](https://doi.org/10.1017/S0022112056000020)   
   "_On the collision of drops in turbulent clouds_"
 - [Ludlam & Mason 1957 (volume 10/48 of "Encyclopedia of Physics")](http://doi.org/10.1007/978-3-642-45881-1_9)   
   "_The Physics of Clouds_"
+- [Braham et al. 1957 (Meteorol. Monog. 2)](http://doi.org/10.1007/978-1-940033-17-4_4)   
+  "_Artificial Nucleation of Cumulus Clouds_"
 - [Twomey 1959 (Pure Appl. Geophys.)](http://doi.org/10.1007/BF01993560)   
   "_The nuclei of natural cloud formation part II: The supersaturation in natural clouds and the variation of cloud droplet concentration_"
