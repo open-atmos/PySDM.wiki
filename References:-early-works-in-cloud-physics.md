@@ -43,6 +43,8 @@
 - [Schumann 1940 (QJRMS)](http://doi.org/10.1002/qj.49706628508)   
   "_Theoretical aspects of the size distribution of fog particles_"
 - Langmuir 1944
+- Fnideisen 1944 (lecture given in Prague, original at the Institut for Physics of the Atmosphere, Czech Academy of Science)   
+  "_Wasserdampfuebersaettingungen bei der Wolkenentstehung_"
 - [Howell 1949](http://doi.org/10.1175/1520-0469%281949%29006<0134:TGOCDI>2.0.CO;2)   
   "_The growth of cloud drops in uniformly cooled air_"
 - [Kraus & Smith 1949 (Aust. J. Sci. Res.)](http://doi.org/10.1071/CH9490376)   
