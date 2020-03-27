@@ -104,6 +104,10 @@
 - [Korhonen et al. 2005 (Atmos. Chem. Phys. 5)](https://doi.org/10.5194/acp-5-2561-2005) cited by: [Google Scholar](https://scholar.google.com/scholar?cites=5294110067455422572)
 - [Arabas & Pawlowska 2011 (Geosci. Model. Dev. 4)](http://doi.org/10.5194/gmd-4-15-2011) cited by: [Google Scholar](https://scholar.google.com/scholar?cites=16043580460518615487)
 
+### numerical analysis of the Lagrangian system
+- [Arnason & Brown 1971 (J. Atmos. Sci. 28)](http://doi.org/10.1175/1520-0469(1971)028<0072:GOCDBC>2.0.CO;2)   
+  "_Growth of Cloud Droplets by Condensation: A Problem in Computational Stability_"
+
 ### Eulerian spectrum discretisation issues in condensation/evaporation:
 see [MPyDATA wiki](https://github.com/atmos-cloud-sim-uj/MPyDATA/wiki/References/_edit#upwind-mpdata-and-other-transport-solvers-for-condensational-growth)
 
