@@ -69,6 +69,8 @@
   "_Free Fall Breakup of Large Drops_"
 - [Saffman & Turner 1956 (J. Fluid Mech. 1)](https://doi.org/10.1017/S0022112056000020)   
   "_On the collision of drops in turbulent clouds_"
+- [East 1957 (QJRMS 83)](http://doi.org/10.1002/qj.49708335506)   
+  "_An inherent precipitation mechanism in cumulus clouds_" 
 - [Ludlam & Mason 1957 (volume 10/48 of "Encyclopedia of Physics")](http://doi.org/10.1007/978-3-642-45881-1_9)   
   "_The Physics of Clouds_"
 - [Braham et al. 1957 (Meteorol. Monog. 2)](http://doi.org/10.1007/978-1-940033-17-4_4)   
