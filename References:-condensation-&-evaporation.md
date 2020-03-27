@@ -49,6 +49,8 @@
 - Ostwald 1900
 - [Arenberg 1939 (J. Atmos. Sci.)](http://doi.org/10.1175/1520-0477-20.10.444) cited by: [Google Scholar](https://scholar.google.com/scholar?cites=8244002676805439446)
 - [Hagen 1979](https://doi.org/10.1175/1520-0450%281979%29018%3C1035:ANCMFT%3E2.0.CO;2)
+- [Tsang & Brock 1986](https://doi.org/10.1080/02786828608959103)   
+  "_Dynamics of Ostwald Ripening with Coalescencefor Aerosols with Continuum Diffusive GrowthLaws_"
 - [Gelbard 1990](https://doi.org/10.1080/02786829008959355)
 - [Kulmala et al. 1992](https://doi.org/10.1016/0021-8502%2892%2990362-Y)
 - [Srivastava 1991](http://doi.org/10.1175/1520-0469%281991%29048<1596%3AGOCDBC>2.0.CO%3B2)
