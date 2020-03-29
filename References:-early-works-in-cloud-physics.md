@@ -65,6 +65,8 @@
   "_The production of showers by the growth of ice particles_"
 - [Squires 1952 (Aust. J. Sci. Res)](http://doi.org/10.1071/CH9520059)   
   "_The Growth of Cloud Drops by Condensation. I. General Characteristics_"
+- [Telford 1955 (J. Meteorol 12)](https://doi.org/10.1175/1520-0469(1955)012%3C0436:ANAOCT%3E2.0.CO;2)    
+  "_A new aspect of coalescence theory_"
 - [Magarvey & Taylor 1956 (J. Appl. Phys. 27)](http://doi.org/10.1063/1.1722216)   
   "_Free Fall Breakup of Large Drops_"
 - [Saffman & Turner 1956 (J. Fluid Mech. 1)](https://doi.org/10.1017/S0022112056000020)   
