@@ -1,4 +1,6 @@
 ### updraft-downdraft cycle in adiabatic parcel:
+- [Korolev 1995 (J. Atmos. Sci.)](https://doi.org/10.1175/1520-0469(1995)052<3620:TIOSFO>2.0.CO;2)   
+  "_The Influence of Supersaturation Fluctuations on Droplet Size Spectra Formation_"
 - [Korolev & Mazin 2003](https://doi.org/10.1175/1520-0469%282003%29060%3C2957:SOWVIC%3E2.0.CO;2)
 - [Pinsky et al. 2013 (J. Atmos. Sci.)](https://doi.org/10.1175/JAS-D-12-077.1)
 - [Korolev et al. 2013 (J. Atmos. Sci.)](https://doi.org/10.1175/JAS-D-12-0182.1)
