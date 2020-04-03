@@ -1,3 +1,7 @@
+### textbooks:
+- [Sharp 2017](https://doi.org/10.25844/h9q1-0p82)   
+  "_Principles of Stable Isotope Geochemistry_"
+
 ### reviews:
 - [Gourcy et al. 2005](https://doi.org/10.1007/1-4020-3023-1_4)   
   "_Stable Oxygen and Hydrogen Isotopes in Precipitation_"
