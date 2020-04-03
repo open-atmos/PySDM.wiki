@@ -25,6 +25,8 @@
   "_New Aspects of Aerosol Growth Processes_"
 - [Politovich & Cooper 1988 (J. Atmos. Sci.)](https://doi.org/10.1175/1520-0469%281988%29045%3C1651:VOTSIC%3E2.0.CO;2)
 - [Srivastava 1989 (J. Atmos. Sci. 46(7))](http://doi.org/10.1175/1520-0469%281989%29046<0869%3AGOCDBC>2.0.CO%3B2)
+- [Korolev 1995 (J. Atmos. Sci.)](https://doi.org/10.1175/1520-0469(1995)052<3620:TIOSFO>2.0.CO;2)   
+  "_The Influence of Supersaturation Fluctuations on Droplet Size Spectra Formation_"
 - [Kulmala et al. 1997 (J. Aerosol Sci.)](https://doi.org/10.1016/S0021-8502(97)00015-3)
 - [Khvorostyanov & Curry 1999 (J. Atmos. Sci. 56(23))](http://dx.doi.org/10.1175/1520-0469%281999%29056%3C3997:TTTOSC%3E2.0.CO;2)
 - [Hammer et al. 2015](http://doi.org/10.5194/acp-15-10309-2015)
