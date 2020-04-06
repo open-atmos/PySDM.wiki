@@ -7,7 +7,8 @@
 - [Imamura & Hashimoto 2001 (J. Atmos. Sci. 58)](http://doi.org/10.1175/1520-0469%282001%29058<3597%3AMOVCIR>2.0.CO%3B2)
 
 ### Titan:
-- 
+- [Toon, O.B. and Turco, R.P. and Pollack, J.B. 1980 (Icarus 43)](http://doi.org/10.1016/0019-1035(80)90173-6)   
+  "_A physical model of Titan’s clouds_"
 
 ### Ouzo:
 - [Vitale and Katz 2003 (Langmuir)](http://doi.org/10.1021/la026842o)
