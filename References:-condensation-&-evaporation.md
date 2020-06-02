@@ -117,6 +117,14 @@ see [MPyDATA wiki](https://github.com/atmos-cloud-sim-uj/MPyDATA/wiki/References
 - [Grabowski & Morrison 2008 (Mon. Wea. Rev. 136(3))](http://doi.org/10.1175/2007MWR2283.1)
 - [Hoffmann 2016 (Mon. Wea. Rev. 144(1))](http://doi.org/10.1175/MWR-D-15-0234.1)
 
+### deliquescence/efflorescence:
+- [Tang et al. 1997 (JGR)](http://doi.org/10.1029/97JD01806)   
+  "_Thermodynamic and optical properties of sea salt aerosols_"
+- [Mikhailov et al. 2004 (ACP)](https://doi.org/10.5194/acp-4-323-2004)   
+  "_Interaction of aerosol particles composed of protein and saltswith water vapor: hygroscopic growth and microstructural rearrangement_"
+- [Gupta et al. 2015 (ACP)](http://doi.org/10.5194/acp-15-3379-2015)   
+  "_Hygroscopic properties of NaCl and NaNO3 mixture particles as reacted inorganic sea-salt aerosol surrogates_"
+
 ### timescales:
 - [Saito et al. 2019 (J. Fluid Mech. 880)](https://doi.org/10.1017/jfm.2019.775)      
   "_A new time scale for turbulence modulation by particles_"
