@@ -77,5 +77,7 @@
   "_The Physics of Clouds_"
 - [Braham et al. 1957 (Meteorol. Monog. 2)](http://doi.org/10.1007/978-1-940033-17-4_4)   
   "_Artificial Nucleation of Cumulus Clouds_"
+- [Rooth 1957 (Tellus 9)](https://doi.org/10.3402/tellusa.v9i3.9104)   
+  "_On a Special Aspect of the Condensation Processand its Importance in the Treatment of Cloud Particle Growth_"
 - [Twomey 1959 (Pure Appl. Geophys.)](http://doi.org/10.1007/BF01993560)   
   "_The nuclei of natural cloud formation part II: The supersaturation in natural clouds and the variation of cloud droplet concentration_"
