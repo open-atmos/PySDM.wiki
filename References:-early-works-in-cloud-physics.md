@@ -49,6 +49,8 @@
   "_The growth of cloud drops in uniformly cooled air_"
 - [Kraus & Smith 1949 (Aust. J. Sci. Res.)](http://doi.org/10.1071/CH9490376)   
   "_Theoretical Aspects of Cloud Drop Distributions_"
+- [Gunn & Kinzer 1949 (J. Meteorology)](https://doi.org/10.1175/1520-0469(1949)006%3C0243:TTVOFF%3E2.0.CO;2)   
+  "_The terminal velocity of fall for water droplets in stagnant air_"
 
 ### 1950-s
 - [Tsuji 1950 (J. Meteorol. Soc. Jpn Ser. II 28)](https://doi.org/10.2151/jmsj1923.28.4_122)   
