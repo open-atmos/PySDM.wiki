@@ -41,6 +41,8 @@
 - [Novakov & Penner 1993 (Nature 365)](https://doi.org/10.1038/365823a0)
 - [Kulmala et al. 1997 (Nature 388)](http://doi.org/10.1038/41000)
 - [Chuang et al. 1997 (Nature 390)](https://doi.org/10.1038/37576)
+- [Facchini et al. 1999 (Nature 401)](https://doi.org/10.1038/45758)   
+  _Cloud albedo enhancement by surface-active organic solutes in growing droplets_
 
 ### 2000-s
 - [Rosenfeld 2000 (Science 287)](https://doi.org/10.1126/science.287.5459.1793)
