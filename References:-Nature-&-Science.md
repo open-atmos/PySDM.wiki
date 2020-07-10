@@ -52,6 +52,8 @@
 - [Rosenfeld et al. 2002 (Science 297)](https://doi.org/10.1126/science.1073869)
 - [Andreae et al. 2004 (Science 303)](https://doi.org/10.1126/science.1092779)
 - [Fridlind et al. 2004 (Science 304)](https://doi.org/10.1126/science.1094947)
+- [Penner et al. 2004 (Nature 427)](https://doi.org/10.1038/nature02234)   
+  "_Observational evidence of a change in radiative forcing due to the indirect aerosol effect_"
 - [Worden et al. 2007 (Nature 445)](http://doi.org/10.1038/nature05508)   
   "_Importance of rain evaporation and continental convection in the tropical water cycle_"
 - [Rosenfeld et al. 2008 (Science 321)](https://doi.org/10.1126/science.1160606)
