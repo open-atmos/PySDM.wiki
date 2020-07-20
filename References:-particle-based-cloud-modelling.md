@@ -13,7 +13,7 @@
 
 ### 2D warm particle-based cloud simulations (condensation + coalescence)
 - [Shima et al. 2009 (QJRMS 135)](http://doi.org/10.1002/qj.441) cited by: [Google Scholar](https://scholar.google.com/scholar?cites=12021494517260972750)
-- [Riechelmann et al. 2012](http://10.1088/1367-2630/14/6/065008)
+- [Riechelmann et al. 2012](http://doi.org/10.1088/1367-2630/14/6/065008)
 - [Andrejczuk et al. 2014](https://doi.org/10.1016/j.atmosres.2014.01.006)
 - [Arabas et al. 2015](http://dx.doi.org/10.5194/gmd-8-1677-2015)
 - [Jaruga et al. 2018](http://doi.org/10.5194/gmd-11-3623-2018)
