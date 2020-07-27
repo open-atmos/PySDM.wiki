@@ -100,6 +100,8 @@
 ### numerical analysis of the Lagrangian system
 - [Arnason & Brown 1971 (J. Atmos. Sci. 28)](http://doi.org/10.1175/1520-0469(1971)028<0072:GOCDBC>2.0.CO;2)   
   "_Growth of Cloud Droplets by Condensation: A Problem in Computational Stability_"
+- [Brown 1977 (J. Atmos. Sci.)](https://doi.org/10.1175/1520-0469(1977)034<1142:CPIMFE>2.0.CO;2)   
+  "_Clark's partially implicit method for efficient solution of the condensation equations_"
 
 ### Eulerian spectrum discretisation issues in condensation/evaporation:
 see [MPyDATA wiki](https://github.com/atmos-cloud-sim-uj/MPyDATA/wiki/References/_edit#upwind-mpdata-and-other-transport-solvers-for-condensational-growth)
