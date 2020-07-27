@@ -113,7 +113,6 @@ see [MPyDATA wiki](https://github.com/atmos-cloud-sim-uj/MPyDATA/wiki/References
   "_New Aspects of Aerosol Growth Processes_"
 - [Loyalka & Park 1988 (J. Colloid Int. Surf. 125(2))](https://doi.org/10.1016/0021-9797%2888%2990038-0)
   cited by: [Google Scholar](https://scholar.google.com/scholar?cites=4225729678301466393)
-- Rogers & Yau
 
 ### spurious supersaturation (numerics):
 - [Stevens et al. 1996 (Mon. Wea. Rev. 124)](http://doi.org/10.1175/1520-0493%281996%29124%3C1034:TSPOCE%3E2.0.CO;2)
