@@ -107,6 +107,8 @@
 see [MPyDATA wiki](https://github.com/atmos-cloud-sim-uj/MPyDATA/wiki/References/_edit#upwind-mpdata-and-other-transport-solvers-for-condensational-growth)
 
 ### analytical solutions for drop growth:
+- [Kovetz 1969 (J. Atmos. Sci. 26)](https://10.1175/1520-0469(1969)026<0302:AASFTC>2.0.CO;2)    
+  "_An Analytical Solution for the Change of Cloud and Fog Droplet Spectra Due to Condensation_"
 - [Brock 1982 (Aerosol Sci. Tech. 2)](http://doi.org/10.1080/02786828308958617)   
   "_New Aspects of Aerosol Growth Processes_"
 - [Loyalka & Park 1988 (J. Colloid Int. Surf. 125(2))](https://doi.org/10.1016/0021-9797%2888%2990038-0)
