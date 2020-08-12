@@ -8,3 +8,8 @@
 - CCNC modelling?
 - spurious supersaturation
 - https://kitware.github.io/vtk-js/examples/
+- breakup
+- kernel visualisation
+- lognormal
+- plankton
+- turbulent kernel
