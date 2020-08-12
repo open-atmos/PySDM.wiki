@@ -13,3 +13,5 @@
 - lognormal
 - plankton
 - turbulent kernel
+- better than bisection
+- ventilation
