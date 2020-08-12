@@ -15,3 +15,5 @@
 - turbulent kernel
 - better than bisection
 - ventilation
+- Jensen & Nugent example
+- Unterstrasser box and column examples
