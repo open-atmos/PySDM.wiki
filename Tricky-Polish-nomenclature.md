@@ -28,6 +28,7 @@
   * overcast
 ## P 
   * parametrisation = parametryzacja
+  * particle-based (model, microphysics, ...)
   * Pitot tube
 ## S
   * scavenging
