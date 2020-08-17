@@ -2,6 +2,7 @@
 - fog
 - ouzo
 - Venus
+- oil in water
 - Hoppel
 - one of stat-phys papers (Williams & Wojtowicz '82, Provata & Nicolis, Wu & McFarquhar '18)
 - parcel output on metpy plots (CAPE?)
