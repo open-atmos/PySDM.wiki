@@ -42,3 +42,12 @@
 
 ### 2D-bin:
 - 
+
+### "impossible" quotes:
+- [Simmel & Wurzler 2006](https://doi.org/10.1016/j.atmosres.2005.08.002)   
+  "Condensation and activation in sectional cloud microphysical models"   
+  _The use of a fixed grid allows for an easy implementation of collision processes, which is not
+possible for a moving grid (Lagrangian) approach._
+- Jacobson 2005   
+  "Fundamentals of Atmospheric Modeling"   
+  "Because of the problems described, the full-moving structure is not used in three-dimensional models"
