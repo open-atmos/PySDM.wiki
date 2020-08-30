@@ -54,3 +54,9 @@ possible for a moving grid (Lagrangian) approach._
 - Jacobson 2005   
   "Fundamentals of Atmospheric Modeling"   
   "Because of the problems described, the full-moving structure is not used in three-dimensional models"
+
+### lucky droplets
+- [East 1957](https://doi.org/10.1002/qj.49708335506)   
+  "An inherent precipitation mechanism in cumulus clouds"
+- [Kostinski & Shaw 2005](https://doi.org/10.1175/BAMS-86-2-235)   
+  "Fluctuations and Luck in Droplet Growth by Coalescence"
