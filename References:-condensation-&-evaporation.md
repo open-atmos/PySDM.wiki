@@ -10,6 +10,8 @@
 - [Young 1974 (J. Atmos. Sci. 31)](http://doi.org/10.1175/1520-0469%281974%29031<1735%3AANSOWO>2.0.CO%3B2)
 - [Loyalka & Park 1988 (J. Colloid Int. Surf. 125(2))](https://doi.org/10.1016/0021-9797%2888%2990038-0)
   cited by: [Google Scholar](https://scholar.google.com/scholar?cites=4225729678301466393)
+- [Barrett & Clement 1986](https://doi.org/10.1016/0021-8502(88)90225-X)   
+  "_Growth rates for liquid drops_"
 - [Vesala et al. 1997 (J. Aerosol Sci. 28(4))](http://doi.org/10.1016/S0021-8502%2896%2900461-2)
 - [Kostinski 2009 (Environ. Res. Lett. 4)](http://doi.org/10.1088/1748-9326/4/1/015005)
 - [Blossey et al. 2010 (J. Geophys. Res. 115)](http://doi.org/10.1029/2010JD014554)   
@@ -55,6 +57,8 @@
 - [Hagen 1979](https://doi.org/10.1175/1520-0450%281979%29018%3C1035:ANCMFT%3E2.0.CO;2)
 - [Tsang & Brock 1986](https://doi.org/10.1080/02786828608959103)   
   "_Dynamics of Ostwald Ripening with Coalescencefor Aerosols with Continuum Diffusive GrowthLaws_"
+- [Barrett & Clement 1986](https://doi.org/10.1016/0021-8502(88)90225-X)   
+  "_Growth rates for liquid drops_"
 - [Gelbard 1990](https://doi.org/10.1080/02786829008959355)
 - [Kulmala et al. 1992](https://doi.org/10.1016/0021-8502%2892%2990362-Y)
 - [Srivastava 1991](http://doi.org/10.1175/1520-0469%281991%29048<1596%3AGOCDBC>2.0.CO%3B2)
