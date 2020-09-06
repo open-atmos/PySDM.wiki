@@ -18,3 +18,4 @@
 - ventilation
 - Jensen & Nugent example
 - Unterstrasser box and column examples
+- ice microphysics according to Shima et al. 2020 (GMD)
