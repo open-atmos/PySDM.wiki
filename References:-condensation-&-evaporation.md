@@ -64,6 +64,9 @@
 - [Srivastava 1991](http://doi.org/10.1175/1520-0469%281991%29048<1596%3AGOCDBC>2.0.CO%3B2)
 - [Çelik and Marwitz 1999](https://doi.org/10.1175/1520-0469%281999%29056%3C3091:DSBBRP%3E2.0.CO;2)
 - [Wood et al. 2002](https://doi.org/10.1175/1520-0469%282002%29059%3C2681:HIITSR%3E2.0.CO;2)
+- [Lewellen 2012](https://doi.org/10.1175/JAS-D-11-029.1)    
+  "_Analytic Solutions for Evolving Size Distributions of Spherical Crystals or Droplets
+Undergoing Diffusional Growth in Different Regimes_"
 - [Baumgartner and Spichtinger 2018](https://doi.org/10.5194/acp-18-2525-2018)
 - [Yang_et_al_2018 (Atmos. Chem. Phys. 18)](http://doi.org/10.5194/acp-18-7313-2018)
 - [Chandrakar et al. 2019 (QJRMS)](https://doi.org/10.1002/qj.3692)   
