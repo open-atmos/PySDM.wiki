@@ -27,7 +27,7 @@
 
 ## E-prints:
 - Bartman & Arabas 2021 (arXiv)    
-  "_Super-Droplet Kernels - backend-level routines for Monte-Carlo particle coagulation solvers: API proposal with CPU and GPU implementation in Python_"
+  "_Super-Droplet Kernels - backend-level routines for Monte-Carlo particle coagulation solvers: API proposal with CPU and GPU implementation in Python_"    
   [[pdf]](https://arxiv.org/pdf/2101.06318.pdf)
   [[www]](https://arxiv.org/abs/2101.06318)
   
