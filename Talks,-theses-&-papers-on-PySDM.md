@@ -24,3 +24,10 @@
   "_PySDM v1.0: Pythonic particle-based cloud microphysics package_"    
   [[pdf]](https://www.ap.uj.edu.pl/diplomas/attachments/file/download/125485/)
   [[www]](https://www.ap.uj.edu.pl/diplomas/141204/)
+
+## E-prints:
+- Bartman & Arabas 2021 (arXiv)    
+  "_Super-Droplet Kernels - backend-level routines for Monte-Carlo particle coagulation solvers: API proposal with CPU and GPU implementation in Python_"
+  [[pdf]](https://arxiv.org/pdf/2101.06318.pdf)
+  [[www]](https://arxiv.org/abs/2101.06318)
+  
