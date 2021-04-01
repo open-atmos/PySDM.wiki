@@ -29,6 +29,10 @@
   [[www]](https://www.ap.uj.edu.pl/diplomas/141204/)
 
 ## E-prints:
+- Bartman et al. 2021 (arXiv)    
+  "_PySDM v1: particle-based cloud modelling package for warm-rain microphysics and aqueous chemistry_"    
+  [[pdf]](https://arxiv.org/pdf/2103.17238.pdf)
+  [[www]](https://arxiv.org/abs/2103.17238)
 - Bartman & Arabas 2021 (arXiv)    
   "_Super-Droplet Kernels - backend-level routines for Monte-Carlo particle coagulation solvers: API proposal with CPU and GPU implementation in Python_"    
   [[pdf]](https://arxiv.org/pdf/2101.06318.pdf)
