@@ -1,3 +1,13 @@
+## E-prints:
+- Bartman et al. 2021 (arXiv)    
+  "_PySDM v1: particle-based cloud modelling package for warm-rain microphysics and aqueous chemistry_"    
+  [[pdf]](https://arxiv.org/pdf/2103.17238.pdf)
+  [[www]](https://arxiv.org/abs/2103.17238)
+- Bartman & Arabas 2021 (arXiv)    
+  "_On the design of Monte-Carlo particle coagulation solver interface: a CPU/GPU Super-Droplet Method case study with PySDM_"    
+  [[pdf]](https://arxiv.org/pdf/2101.06318.pdf)
+  [[www]](https://arxiv.org/abs/2101.06318)
+
 ## Talks:
 - Piotr Bartman & Sylwester Arabas 2021 (Mar. 22, virtual, Software Engineering Assembly, Improving Scientific Software, UCAR)   
   "_Bridging Pythonicity with performance: Monte-Carlo on GPU case study using ThrustRTC and CURandRTC_"   
@@ -28,13 +38,3 @@
   [[pdf]](https://www.ap.uj.edu.pl/diplomas/attachments/file/download/125485/)
   [[www]](https://www.ap.uj.edu.pl/diplomas/141204/)
 
-## E-prints:
-- Bartman et al. 2021 (arXiv)    
-  "_PySDM v1: particle-based cloud modelling package for warm-rain microphysics and aqueous chemistry_"    
-  [[pdf]](https://arxiv.org/pdf/2103.17238.pdf)
-  [[www]](https://arxiv.org/abs/2103.17238)
-- Bartman & Arabas 2021 (arXiv)    
-  "_Super-Droplet Kernels - backend-level routines for Monte-Carlo particle coagulation solvers: API proposal with CPU and GPU implementation in Python_"    
-  [[pdf]](https://arxiv.org/pdf/2101.06318.pdf)
-  [[www]](https://arxiv.org/abs/2101.06318)
-  
