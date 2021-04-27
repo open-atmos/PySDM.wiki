@@ -12,6 +12,7 @@
 - Piotr Bartman & Sylwester Arabas 2021 (Mar. 22, virtual, Software Engineering Assembly, Improving Scientific Software, UCAR)   
   "_Bridging Pythonicity with performance: Monte-Carlo on GPU case study using ThrustRTC and CURandRTC_"   
   [[pdf]](files/PySDM_SEA.pdf "PySDM Presentation PDF")
+  [[youtube]](https://youtu.be/s7iM9RBtULU)
 - Piotr Bartman 2020 (Oct. 30, virtual, Atmospheric Physics Seminar, University of Warsaw)   
   "_PySDM: Pythonic particle-based cloud microphysics package_"   
   [[pdf]](files/PySDM_IGF.pdf "PySDM Presentation PDF")
