@@ -12,3 +12,4 @@ Some of the ideas listed below are good candidates for individual or team projec
 ### New CI features:
 - Apple M1 runs
 - pytest-parallel
+- GPU-enabled runs: https://github.com/jfpanisset/cloud_gpu_build_agent
