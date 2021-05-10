@@ -1,7 +1,7 @@
 Some of the ideas listed below are good candidates for individual or team projects or theses.
 
 New features:
-- logging layer
+- logging layer (https://docs.python.org/3/library/logging.html)
 
 New backends:
 - new GPU backend using CuPy (https://cupy.dev/) 
