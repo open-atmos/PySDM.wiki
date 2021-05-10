@@ -1,11 +1,14 @@
 Some of the ideas listed below are good candidates for individual or team projects or theses.
 
-New features:
+### Performance:
+- employ MergeShuffle for parallel permutations (https://github.com/axel-bacher/mergeshuffle)
+
+### New features:
 - logging layer (https://docs.python.org/3/library/logging.html)
 
-New backends:
+### New backends:
 - new GPU backend using CuPy (https://cupy.dev/) 
 
-New CI features:
+### New CI features:
 - Apple M1 runs
 - pytest-parallel
