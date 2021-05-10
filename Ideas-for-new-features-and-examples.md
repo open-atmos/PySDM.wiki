@@ -5,3 +5,4 @@ New backends:
 
 New CI features:
 - Apple M1 runs
+- pytest-parallel
