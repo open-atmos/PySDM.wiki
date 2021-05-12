@@ -1,13 +1,49 @@
 Some of the ideas listed below are good candidates for individual or team projects or theses.
 
+### Physics:
+- *mixed-phase* processes
+- *water isotopologues*
+- radiative transfer
+- cloud biology: https://acp.copernicus.org/articles/20/1777/2020/acp-20-1777-2020.html
+- breakup
+- Ouzo (Ostwald ripening)
+- kernel specification using Copulae
+- turbulent kernels
+- drop temperatures
+
+### New examples:
+- new Hoppel gap examples, see MoAC wiki
+- the stat-phys & F-P papers - see MoAC wiki
+- Unterstrasser box and column examples
+- Jensen & Nugent example
+- 2nd kinematic framework from Szumowski's paper
+- 2d spectral turbulence kinematic example from Pinsky et al. 2008
+- fog case
+- parcel output on metpy plots (CAPE?)
+- lognormal shape preservation under collisions
+- CCNC instrument
+- Venus clouds
+- cloud seeding example
+- spurious supersaturation
+- sol-gel transition
+- oil in water
+- plankton
+- human speech droplets: http://dx.doi.org/10.1111/ina.12737
+
 ### Performance:
 - employ MergeShuffle for parallel permutations (https://github.com/axel-bacher/mergeshuffle)
+- lookup tables for speeding up physics
 
-### New features:
+### Non-physics new features:
 - logging layer (https://docs.python.org/3/library/logging.html)
-
-### New backends:
+- PM10, PM2.5 products
 - new GPU backend using CuPy (https://cupy.dev/) 
+- kernel density estimate for spectrum (sec. 5.1.4 in Shima et al. '09)
+
+### Visualisations:
+- enhance out-of-the box settings in Paraview (netCDF output)
+- kernel plots
+- droplets in space with vtk-js: https://kitware.github.io/vtk-js/examples/
 
 ### New CI features:
 - Apple M1 runs
