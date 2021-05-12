@@ -1,8 +1,8 @@
 Some of the ideas listed below are good candidates for individual or team projects or theses.
 
 ### Physics:
-- *mixed-phase* processes
-- *water isotopologues*
+- **mixed-phase** processes
+- **water isotopologues**
 - radiative transfer
 - cloud biology: https://acp.copernicus.org/articles/20/1777/2020/acp-20-1777-2020.html
 - breakup
