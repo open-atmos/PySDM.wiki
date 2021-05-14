@@ -45,11 +45,13 @@ Some of the ideas listed below are good candidates for individual or team projec
 - kernel plots
 - droplets in space with vtk-js: https://kitware.github.io/vtk-js/examples/
 
-### New CI features:
+### New CI features (most also applies to PyMPDATA):
 - Apple M1 runs
 - pytest-parallel: https://pypi.org/project/pytest-parallel/
 - GPU-enabled runs: https://github.com/jfpanisset/cloud_gpu_build_agent
-- run codecov (with NUMBA_DISABLE_JIT=1) from Github Actions (currently it is done from Travis and is the only reason we use Travis)
+- phase out Travis after handlind the above on Github Actions:
+  - run codecov (with NUMBA_DISABLE_JIT=1) from Github Actions
+  - parallel=False run on Github Actions
 
 ### Packaging, dissemination, etc:
 - PyPI package
