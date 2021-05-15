@@ -12,6 +12,7 @@ Some of the ideas listed below are good candidates for individual or team projec
 - drop temperatures
 
 ### New examples:
+- external vs. internal mixing (needs adding hygroscopicity as attribute), example e.g. from Arabas & Pawlowska 2011 (GMD)
 - new Hoppel gap examples, see MoAC wiki
 - the stat-phys & F-P papers - see MoAC wiki
 - Unterstrasser box and column examples
