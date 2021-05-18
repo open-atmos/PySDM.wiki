@@ -30,6 +30,7 @@ Some of the ideas listed below are good candidates for individual or team projec
 - oil in water
 - plankton
 - human speech droplets: http://dx.doi.org/10.1111/ina.12737
+- https://www.nature.com/articles/s41598-021-89346-6
 
 ### Performance:
 - employ MergeShuffle for parallel permutations (https://github.com/axel-bacher/mergeshuffle)
