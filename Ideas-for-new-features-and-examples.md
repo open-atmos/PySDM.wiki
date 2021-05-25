@@ -40,6 +40,7 @@ Some of the ideas listed below are good candidates for individual or team projec
 ### Non-physics new features:
 - logging layer (https://docs.python.org/3/library/logging.html)
 - PM10, PM2.5 products
+- mass-doubling spectral discretisation
 - new GPU backend using CuPy (https://cupy.dev/) 
 - kernel density estimate for spectrum (sec. 5.1.4 in Shima et al. '09)
 
