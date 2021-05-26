@@ -38,6 +38,7 @@ Some of the ideas listed below are good candidates for individual or team projec
 - lookup tables for speeding up physics
 
 ### Non-physics new features:
+- serialization of Particles to enable simulation restarts
 - logging layer (https://docs.python.org/3/library/logging.html)
 - PM10, PM2.5 products
 - mass-doubling spectral discretisation
