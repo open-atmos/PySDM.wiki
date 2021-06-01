@@ -11,6 +11,16 @@ Some of the ideas listed below are good candidates for individual or team projec
 - turbulent kernels
 - drop temperatures
 
+### Chemistry:
+- support for >0D (not aware of any major reason it should not work!)
+- reproduce 2D setup simulations from J&P (but also Schmeller & Geresdi '19)
+- @njit for all methods
+- numba.prange where possible
+- GPU support
+- better than Explicit Euler in oxidation
+- unit tests Henry coefficients against chempy
+
+
 ### New examples:
 - comparison against Bott's algorithm solution: https://www2.meteo.uni-bonn.de/forschung/gruppen/tgwww/people/abott/fortran/fortran_english.html
 - external vs. internal mixing (needs adding hygroscopicity as attribute), example e.g. from Arabas & Pawlowska 2011 (GMD)
@@ -36,6 +46,7 @@ Some of the ideas listed below are good candidates for individual or team projec
 ### Performance:
 - employ MergeShuffle for parallel permutations (https://github.com/axel-bacher/mergeshuffle)
 - lookup tables for speeding up physics
+- moments, moments, moments
 
 ### Non-physics new features:
 - serialization of Particles to enable simulation restarts
