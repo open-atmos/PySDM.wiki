@@ -47,6 +47,7 @@ Some of the ideas listed below are good candidates for individual or team projec
 - employ MergeShuffle for parallel permutations (https://github.com/axel-bacher/mergeshuffle)
 - lookup tables for speeding up physics
 - moments, moments, moments
+- use atomicAdd in Numba flag_precipitated
 
 ### Non-physics new features:
 - serialization of Particles to enable simulation restarts
