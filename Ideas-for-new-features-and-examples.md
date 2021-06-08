@@ -53,7 +53,7 @@ Some of the ideas listed below are good candidates for individual or team projec
 - use atomicAdd in Numba flag_precipitated
 
 ### Non-physics new features:
-- create pytest plugin for checking TODO annotations (currently almost the same code is in four repos: PySDM, PySDM-examples, PyMPDATA, PyMPDATA-examples
+- create pytest plugin for checking TODO annotations (currently almost the same code is in four repos: PySDM, PySDM-examples, PyMPDATA, PyMPDATA-examples); also obsolete dependency on ghapi
 - serialization of Particles to enable simulation restarts
 - logging layer (https://docs.python.org/3/library/logging.html)
 - PM10, PM2.5 products
