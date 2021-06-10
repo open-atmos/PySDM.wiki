@@ -10,7 +10,7 @@
 
 ## Talks:
 - Sylwester Arabas 2021 (Jun 10, Computational Mathematics Seminar, UJ)   
-  "_Overview of PySDM and PyMPDATA: two new packages for numerically solving coagulation and transport problems in cloud physics and beyond_"
+  "_Overview of PySDM and PyMPDATA: two new packages for numerically solving coagulation and transport problems in cloud physics and beyond_"   
   [[pdf]](http://www.ii.uj.edu.pl/~arabas/talk-krk-20210610.pdf)
 - Piotr Bartman & Sylwester Arabas 2021 (Mar. 22, virtual, Software Engineering Assembly, Improving Scientific Software, UCAR)   
   "_Bridging Pythonicity with performance: Monte-Carlo on GPU case study using ThrustRTC and CURandRTC_"   
