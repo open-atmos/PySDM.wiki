@@ -12,8 +12,8 @@ Some of the ideas listed below are good candidates for individual or team projec
 - drop temperatures
 
 ### Chemistry:
-- support for >0D (not aware of any major reason it should not work!)
-- reproduce 2D setup simulations from J&P (but also [Schmeller & Geresdi '19](https://doi.org/10.1016/j.atmosenv.2018.10.064))
+- **support for >0D (not aware of any major reason it should not work!)**
+- **reproduce 2D setup simulations from J&P (but also [Schmeller & Geresdi '19](https://doi.org/10.1016/j.atmosenv.2018.10.064))**
 - @njit for all methods
 - numba.prange where possible
 - better than Explicit Euler in oxidation
