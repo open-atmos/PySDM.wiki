@@ -9,8 +9,8 @@
   [[www]](https://arxiv.org/abs/2101.06318)
 
 ## Talks:
-- Piotr Bartman & Sylwester Arabas 2021 (Jun 17, virtual, International Conference on Computational Science)
-  "_On the design of Monte-Carlo particle coagulation solver interface: a CPU/GPU Super-Droplet Method case study with PySDM_"
+- Piotr Bartman & Sylwester Arabas 2021 (Jun 17, virtual, International Conference on Computational Science)   
+  "_On the design of Monte-Carlo particle coagulation solver interface: a CPU/GPU Super-Droplet Method case study with PySDM_"   
   [[pdf]](files/PySDM_ICCS.pdf "PySDM Presentation PDF")
 - Sylwester Arabas 2021 (Jun 10, Computational Mathematics Seminar, UJ)   
   "_Overview of PySDM and PyMPDATA: two new packages for numerically solving coagulation and transport problems in cloud physics and beyond_"   
