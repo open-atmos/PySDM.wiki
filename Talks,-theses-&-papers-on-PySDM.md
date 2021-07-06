@@ -1,10 +1,11 @@
-## E-prints:
+## Papers and e-prints:
 - Bartman et al. 2021 (arXiv)    
   "_PySDM v1: particle-based cloud modelling package for warm-rain microphysics and aqueous chemistry_"    
   [[pdf]](https://arxiv.org/pdf/2103.17238.pdf)
   [[www]](https://arxiv.org/abs/2103.17238)
-- Bartman & Arabas 2021 (arXiv)    
+- Bartman & Arabas 2021 (LNCS, arXiv)    
   "_On the design of Monte-Carlo particle coagulation solver interface: a CPU/GPU Super-Droplet Method case study with PySDM_"    
+  [[doi]](http://dx.doi.org/10.1007/978-3-030-77964-1_2)
   [[pdf]](https://arxiv.org/pdf/2101.06318.pdf)
   [[www]](https://arxiv.org/abs/2101.06318)
 
