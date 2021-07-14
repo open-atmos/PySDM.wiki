@@ -67,6 +67,7 @@ Some of the ideas listed below are good candidates for individual or team projec
 - droplets in space with vtk-js: https://kitware.github.io/vtk-js/examples/
 
 ### New CI features (most also applies to PyMPDATA):
+- pypi deployment (using twine)
 - Apple M1 runs
 - pytest-parallel: https://pypi.org/project/pytest-parallel/
 - GPU-enabled runs: https://github.com/jfpanisset/cloud_gpu_build_agent
