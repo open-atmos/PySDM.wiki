@@ -60,6 +60,7 @@ Some of the ideas listed below are good candidates for individual or team projec
 - mass-doubling spectral discretisation
 - new GPU backend using CuPy (https://cupy.dev/) 
 - kernel density estimate for spectrum (sec. 5.1.4 in Shima et al. '09)
+- 16-bit floating point option?
 
 ### Visualisations:
 - enhance out-of-the box settings in Paraview (netCDF output)
