@@ -52,7 +52,7 @@ Some of the ideas listed below are good candidates for individual or team projec
 - use atomicAdd in Numba flag_precipitated
 - introduce times_max? (one loop less on GPU)
 
-### Non-physics new features:
+### Non-physics new features/refactors:
 - create pytest plugin for checking TODO annotations (currently almost the same code is in four repos: PySDM, PySDM-examples, PyMPDATA, PyMPDATA-examples); also obsolete dependency on ghapi; technical hints could be taken from https://github.com/nschloe/pytest-codeblocks
 - serialization of Particles to enable simulation restarts
 - logging layer (https://docs.python.org/3/library/logging.html)
@@ -61,6 +61,7 @@ Some of the ideas listed below are good candidates for individual or team projec
 - new GPU backend using CuPy (https://cupy.dev/) 
 - kernel density estimate for spectrum (sec. 5.1.4 in Shima et al. '09)
 - 16-bit floating point option?
+- common logic for cell-wise "foreach"
 
 ### Visualisations:
 - enhance out-of-the box settings in Paraview (netCDF output)
