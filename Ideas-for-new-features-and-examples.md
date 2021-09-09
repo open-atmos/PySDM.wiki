@@ -73,9 +73,8 @@ Some of the ideas listed below are good candidates for individual or team projec
 - Apple M1 runs
 - pytest-parallel: https://pypi.org/project/pytest-parallel/
 - GPU-enabled runs: https://github.com/jfpanisset/cloud_gpu_build_agent
-- phase out Travis after handlind the above on Github Actions:
-  - run codecov (with NUMBA_DISABLE_JIT=1) from Github Actions
-  - parallel=False run on Github Actions
+- parallel=False run on Github Actions
+- pylint & mypy within CI script
 
 ### Packaging, dissemination, etc:
 - PyPI package
