@@ -52,6 +52,7 @@ Some of the ideas listed below are good candidates for individual or team projec
 - moments, moments, moments
 - use atomicAdd in Numba flag_precipitated
 - introduce times_max? (one loop less on GPU)
+- padding of arrays for ThrustRTC: idx size and relative storages sizes should be a multiple of 32 to ensure that all data of 1 super-droplets are in one GPU memory bank to avoid serialization
 
 ### Non-physics new features/refactors:
 - create pytest plugin for checking TODO annotations (currently almost the same code is in four repos: PySDM, PySDM-examples, PyMPDATA, PyMPDATA-examples); also obsolete dependency on ghapi; technical hints could be taken from https://github.com/nschloe/pytest-codeblocks
