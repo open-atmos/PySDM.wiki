@@ -79,5 +79,4 @@ Some of the ideas listed below are good candidates for individual or team projec
 - pylint & mypy within CI script
 
 ### Packaging, dissemination, etc:
-- PyPI package
 - conda package
