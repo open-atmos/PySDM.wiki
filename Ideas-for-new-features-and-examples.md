@@ -65,10 +65,11 @@ Some of the ideas listed below are good candidates for individual or team projec
 - 16-bit floating point option?
 - common logic for cell-wise "foreach"
 
-### Visualisations:
+### Visualisations, interactive notebooks, etc:
 - enhance out-of-the box settings in Paraview (netCDF output)
 - kernel plots
 - droplets in space with vtk-js: https://kitware.github.io/vtk-js/examples/
+- more controls in kinematic 2D GUI: spin-up, random seed, terminal velocity choice, kernel choice, backend choice, aerosol spectrum parameters, parallelisation controls, products, initialisation controls (constant multiplicity, ...)
 
 ### New CI features (most also applies to PyMPDATA):
 - pypi deployment (using twine)
