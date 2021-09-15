@@ -79,6 +79,7 @@ Some of the ideas listed below are good candidates for individual or team projec
 - parallel=False run on Github Actions
 - pylint & mypy within CI script
 - use pytest-check-links on GA for checking links in README and notebooks: https://github.com/jupyterlab/pytest-check-links
+- assertions for execution times (e.g. for testing numba version bumps)
 
 ### Packaging, dissemination, etc:
 - conda package
