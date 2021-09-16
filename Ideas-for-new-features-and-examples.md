@@ -45,7 +45,10 @@ Some of the ideas listed below are good candidates for individual or team projec
 - human speech droplets: http://dx.doi.org/10.1111/ina.12737
 - https://www.nature.com/articles/s41598-021-89346-6
 - co-condensation: https://www.nature.com/articles/ngeo1809
+
+### Unit test ideas
 - two-sd ripening test case
+- n=0 energy conservation test for parcel
 
 ### Performance:
 - employ MergeShuffle for parallel permutations (https://github.com/axel-bacher/mergeshuffle)
