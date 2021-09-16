@@ -49,6 +49,7 @@ Some of the ideas listed below are good candidates for individual or team projec
 ### Unit test ideas
 - two-sd ripening test case
 - n=0 energy conservation test for parcel
+- unit test checking precipitation from other than lowest grid cell
 
 ### Performance:
 - employ MergeShuffle for parallel permutations (https://github.com/axel-bacher/mergeshuffle)
