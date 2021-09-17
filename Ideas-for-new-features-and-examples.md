@@ -10,6 +10,7 @@ Some of the ideas listed below are good candidates for individual or team projec
 - kernel specification using Copulae
 - turbulent kernels
 - drop temperatures
+- diffusion kinetics as in eq. 9 G&T'21: https://acp.copernicus.org/articles/21/4059/2021/ 
 
 ### Chemistry:
 - **support for >0D (not aware of any major reason it should not work!)**
