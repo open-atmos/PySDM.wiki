@@ -64,6 +64,7 @@ Some of the ideas listed below are good candidates for individual or team projec
 - rethink if gamma vector should not be of integer type
 - gradually decrease the amount of shuffled numbers during adaptive coalescence substeps
 - parallel random shuffling on CPU (np.random.rand() within numba.prange), hint: https://github.com/numba/numba/issues/2486#issuecomment-320089562
+- one loop instead of two in coalescence normalize (without the need to use temporary memory for norm_factor)
 
 ### Non-physics new features/refactors:
 - create pytest plugin for checking TODO annotations (currently almost the same code is in four repos: PySDM, PySDM-examples, PyMPDATA, PyMPDATA-examples); also obsolete dependency on ghapi; technical hints could be taken from https://github.com/nschloe/pytest-codeblocks
