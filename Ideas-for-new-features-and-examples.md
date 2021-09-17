@@ -50,6 +50,7 @@ Some of the ideas listed below are good candidates for individual or team projec
 - two-sd ripening test case
 - n=0 energy conservation test for parcel
 - unit test checking precipitation from other than lowest grid cell
+- 32-bit multiplicity overflows (see xfail in Berry smoke test)
 
 ### Performance:
 - employ MergeShuffle for parallel permutations (https://github.com/axel-bacher/mergeshuffle)
