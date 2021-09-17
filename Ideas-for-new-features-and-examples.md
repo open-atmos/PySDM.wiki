@@ -61,6 +61,7 @@ Some of the ideas listed below are good candidates for individual or team projec
 - common base class for kinematic envs
 - phase out precision resolver (precision field for Formulae?) + usage also for constants
 - unify ParticlesSizeSpectrum and ParticlesVolumeSpectrum products 
+- combine fuse logic with dt_range in make_adapt_substeps(), i.e. set n_substeps_max = ... (fuse) instead of raising NotImplementedError() 
 
 ### Performance:
 - employ MergeShuffle for parallel permutations (https://github.com/axel-bacher/mergeshuffle)
