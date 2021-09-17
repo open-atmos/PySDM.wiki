@@ -53,6 +53,7 @@ Some of the ideas listed below are good candidates for individual or team projec
 - n=0 energy conservation test for parcel
 - unit test checking precipitation from other than lowest grid cell
 - 32-bit multiplicity overflows (see xfail in Berry smoke test)
+- tests for collision_deficit=0 with adaptivity=True (and !=0 for adaptivity=False) (i.e., ``min`` would not be needed in ``g = min(int(gamma[i]), prop)`` in compute_gamma_body() with adaptivity)
 
 ### Performance:
 - employ MergeShuffle for parallel permutations (https://github.com/axel-bacher/mergeshuffle)
