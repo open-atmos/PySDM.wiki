@@ -64,6 +64,7 @@ Some of the ideas listed below are good candidates for individual or team projec
 - unify ParticlesSizeSpectrum and ParticlesVolumeSpectrum products 
 - combine fuse logic with dt_range in make_adapt_substeps(), i.e. set n_substeps_max = ... (fuse) instead of raising NotImplementedError() 
 - remove length from backend methods (len(idx) enough) 
+- remove all explicit types from C++ code in Thrust backend (decltype + auto should be enough)
 
 ### Performance:
 - employ MergeShuffle for parallel permutations (https://github.com/axel-bacher/mergeshuffle)
