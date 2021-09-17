@@ -11,6 +11,7 @@ Some of the ideas listed below are good candidates for individual or team projec
 - turbulent kernels
 - drop temperatures
 - diffusion kinetics as in eq. 9 G&T'21: https://acp.copernicus.org/articles/21/4059/2021/ 
+- add checks for mass conservation in dry radius discretisation (if we are discretising number distribution, in the example (or even within initialisation logic) we should be able to impose a threshold on the acceptable level of incurred mass difference (between the one obtainable via moments of dry volume and the analytical value stemming from lognormal distribution parameters)) 
 
 ### Chemistry:
 - **support for >0D (not aware of any major reason it should not work!)**
