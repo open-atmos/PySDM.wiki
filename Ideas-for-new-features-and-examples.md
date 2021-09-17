@@ -7,7 +7,7 @@ Some of the ideas listed below are good candidates for individual or team projec
 - cloud biology: https://acp.copernicus.org/articles/20/1777/2020/acp-20-1777-2020.html
 - breakup
 - Ouzo (Ostwald ripening)
-- kernel specification using Copulae
+- ventilation coefficient in condensation
 - turbulent kernels
 - drop temperatures
 - the initial water amount added to the system by r_wet_init - where and how to take into account/report
