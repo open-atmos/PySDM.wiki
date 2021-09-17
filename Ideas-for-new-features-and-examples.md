@@ -55,6 +55,11 @@ Some of the ideas listed below are good candidates for individual or team projec
 - 32-bit multiplicity overflows (see xfail in Berry smoke test)
 - tests for collision_deficit=0 with adaptivity=True (and !=0 for adaptivity=False) (i.e., ``min`` would not be needed in ``g = min(int(gamma[i]), prop)`` in compute_gamma_body() with adaptivity)
 
+### Refactors
+- around super().sync()/self.notify() magic in moist environments
+- common base class for kinematic envs
+- phase out precision resolver (precision field for Formulae?) + usage also for constants
+
 ### Performance:
 - employ MergeShuffle for parallel permutations (https://github.com/axel-bacher/mergeshuffle)
 - lookup tables for speeding up physics
