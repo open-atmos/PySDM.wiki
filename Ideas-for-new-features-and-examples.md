@@ -67,6 +67,7 @@ Some of the ideas listed below are good candidates for individual or team projec
 - remove length from backend methods (len(idx) enough) 
 - remove all explicit types from C++ code in Thrust backend (decltype + auto should be enough)
 - something cleaner than: particulator.attributes.attributes[...].mark_updated()
+- create a base class for all *Methods backend.impl classes to fix self.formulae initialisation
 
 ### Performance:
 - employ MergeShuffle for parallel permutations (https://github.com/axel-bacher/mergeshuffle)
