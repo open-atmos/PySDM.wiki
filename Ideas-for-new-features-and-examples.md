@@ -57,6 +57,7 @@ Some of the ideas listed below are good candidates for individual or team projec
 - 32-bit multiplicity overflows (see xfail in Berry smoke test)
 - tests for collision_deficit=0 with adaptivity=True (and !=0 for adaptivity=False) (i.e., ``min`` would not be needed in ``g = min(int(gamma[i]), prop)`` in compute_gamma_body() with adaptivity)
 - depict float/double difference case with a unit test (to check if fakeThrust is able to reproduce it) (this first need a big refactor around PrecisionResolver - currently switching the precision requires modifying source code!)
+- include a sample reference netCDF file in the repo and check if its contents match the data generated within CI (what about including Wall and CPU times?) 
 
 ### Refactors
 - around super().sync()/self.notify() magic in moist environments
