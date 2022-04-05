@@ -25,6 +25,7 @@ Some of the ideas listed below are good candidates for individual or team projec
 - GPU support
 
 ### New examples:
+- transport options from [Maxey & Corrsin](https://doi.org/10.1175/1520-0469(1986)043%3C1112:GSOAPI%3E2.0.CO;2)
 - sub-stepping issue described in appendix B of UWLCM paper: https://www.geosci-model-dev.net/12/2587/2019/#section9
 - figures from "An elementary parcel model with explicit condensation and supersaturation" by Rogers (1975, https://doi.org/10.1080/00046973.1975.9648397)
 - Fig 4a from Wang & Grabowski 2009 as parcel coalescence example (https://rmets.onlinelibrary.wiley.com/doi/epdf/10.1002/asl.210)
