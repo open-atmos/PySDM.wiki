@@ -3,6 +3,7 @@ Some of the ideas listed below are good candidates for individual or team projec
 ### Physics:
 - **mixed-phase** processes
 - **water isotopologues**
+- cloud formation on adiabatic descent (Bohren 1986, JAS)
 - radiative transfer (see Numba code here: https://doi.org/10.1016/j.cpc.2021.108198)
 - cloud biology: https://acp.copernicus.org/articles/20/1777/2020/acp-20-1777-2020.html
 - breakup
