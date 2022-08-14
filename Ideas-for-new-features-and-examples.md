@@ -90,6 +90,7 @@ Some of the ideas listed below are good candidates for individual or team projec
 - one loop instead of two in coalescence normalize (without the need to use temporary memory for norm_factor)
 
 ### Non-physics new features/refactors:
+- Amazon SageMaker badges?
 - create pytest plugin for checking TODO annotations (currently almost the same code is in four repos: PySDM, PySDM-examples, PyMPDATA, PyMPDATA-examples); also obsolete dependency on ghapi; technical hints could be taken from https://github.com/nschloe/pytest-codeblocks
 - serialization of Particles to enable simulation restarts
 - logging layer (https://docs.python.org/3/library/logging.html)
