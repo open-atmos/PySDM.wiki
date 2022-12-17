@@ -1,8 +1,6 @@
 Some of the ideas listed below are good candidates for individual or team projects or theses.
 
 ### Physics:
-- **mixed-phase** processes
-- **water isotopologues**
 - mixing scenario indicator product (like the alpha parameter from Grabowski & Morrison)
 - deliquescence + efflorescence
 - cloud formation on adiabatic descent (Bohren 1986, JAS)
@@ -36,6 +34,7 @@ Some of the ideas listed below are good candidates for individual or team projec
 - new Hoppel gap examples, see MoAC wiki
 - the stat-phys & F-P papers - see MoAC wiki
 - Unterstrasser box and column examples
+- rock-paper-scissors :) https://arxiv.org/abs/1808.02386
 - Jensen & Nugent example
 - 2nd kinematic framework from Szumowski's paper
 - 2d spectral turbulence kinematic example from Pinsky et al. 2008
