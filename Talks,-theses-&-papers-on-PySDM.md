@@ -33,6 +33,16 @@
   [[pdf]](https://arxiv.org/pdf/2101.06318.pdf)
   [[www]](https://arxiv.org/abs/2101.06318)
 
+## Theses:
+- Oleksii Bulenok 2023 (MSc in Computer Science, Jagiellonian University)    
+  "_Monte-Carlo collisional breakup in PySDM: GPU support and validation against analytical solutions_"    
+  [[pdf]](https://www.ap.uj.edu.pl/diplomas/attachments/file/download/168064/)
+  [[www]](https://www.ap.uj.edu.pl/diplomas/166879/)
+- Piotr Bartman 2020 (MSc in Computer Science, Jagiellonian University)    
+  "_PySDM v1.0: Pythonic particle-based cloud microphysics package_"    
+  [[pdf]](https://www.ap.uj.edu.pl/diplomas/attachments/file/download/125485/)
+  [[www]](https://www.ap.uj.edu.pl/diplomas/141204/)
+
 ## Talks:
 - Sylwester Arabas 2022 (Seminar at the School of Marine and Atmospheric Sciences, Stony Brook University, NY)   
   "_PySDM: a novel Pythonic tool for modelling cloud microphysics_"   
@@ -67,13 +77,3 @@
   [[pdf]](http://www.ii.uj.edu.pl/~arabas/talk-20190823-Kobe.pdf)
   [[www]](https://s-shima-lab.sakura.ne.jp/en/events/seminars/#seminar_190823)
  
-## Theses:
-- Oleksii Bulenok 2023 (MSc in Computer Science, Jagiellonian University)    
-  "_Monte-Carlo collisional breakup in PySDM: GPU support and validation against analytical solutions_"    
-  [[pdf]](https://www.ap.uj.edu.pl/diplomas/attachments/file/download/168064/)
-  [[www]](https://www.ap.uj.edu.pl/diplomas/166879/)
-- Piotr Bartman 2020 (MSc in Computer Science, Jagiellonian University)    
-  "_PySDM v1.0: Pythonic particle-based cloud microphysics package_"    
-  [[pdf]](https://www.ap.uj.edu.pl/diplomas/attachments/file/download/125485/)
-  [[www]](https://www.ap.uj.edu.pl/diplomas/141204/)
-
