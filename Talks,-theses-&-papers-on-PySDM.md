@@ -1,11 +1,23 @@
-## Papers and e-prints:
-- Bartman et al. 2021 (arXiv)    
+## Papers documenting PySDM developments and usage:
+- Arabas et al. 2023 (arXiv)    
+  "_Immersion freezing in particle-based aerosol-cloud microphysics: a probabilistic perspective on singular and time-dependent models_"    
+  [[doi]](https://doi.org/10.48550/arXiv.2308.05015)
+  [[pdf]](https://arxiv.org/pdf/2308.05015)
+- de Jong et al. 2023 (GMD)    
+  "_Breakups are Complicated: An Efficient Representation of Collisional Breakup in the Superdroplet Method_"    
+  [[doi]](https://doi.org/10.5194/gmd-16-4193-2023))
+  [[pdf]](https://gmd.copernicus.org/articles/16/4193/2023/gmd-16-4193-2023.pdf)
+- de Jong et al. 2023 (JOSS)    
+  "_New developments in PySDM and PySDM-examples v2: collisional breakup, immersion freezing, dry aerosol initialization, and adaptive time-stepping_"    
+  [[doi]](https://doi.org/10.21105/joss.04968))
+  [[pdf]](https://www.theoj.org/joss-papers/joss.04968/10.21105.joss.04968.pdf)
+- Bartman et al. 2022 (JOSS)    
   "_PySDM v1: particle-based cloud modelling package for warm-rain microphysics and aqueous chemistry_"    
-  [[pdf]](https://arxiv.org/pdf/2103.17238.pdf)
-  [[www]](https://arxiv.org/abs/2103.17238)
+  [[doi]](https://doi.org/10.21105/joss.03219)
+  [[pdf]](https://www.theoj.org/joss-papers/joss.03219/10.21105.joss.03219.pdf)
 - Bartman & Arabas 2021 (LNCS, arXiv)    
   "_On the design of Monte-Carlo particle coagulation solver interface: a CPU/GPU Super-Droplet Method case study with PySDM_"    
-  [[doi]](http://dx.doi.org/10.1007/978-3-030-77964-1_2)
+  [[doi]](http://doi.org/10.1007/978-3-030-77964-1_2)
   [[pdf]](https://arxiv.org/pdf/2101.06318.pdf)
   [[www]](https://arxiv.org/abs/2101.06318)
 
@@ -41,7 +53,11 @@
   [[www]](https://s-shima-lab.sakura.ne.jp/en/events/seminars/#seminar_190823)
  
 ## Theses:
-- Piotr Bartman 2020 (defended Aug. 27, MSc in Computer Science, Jagiellonian University)    
+- Oleksii Bulenok 2023 (MSc in Computer Science, Jagiellonian University)    
+  "_Monte-Carlo collisional breakup in PySDM: GPU support and validation against analytical solutions_"    
+  [[pdf]](https://www.ap.uj.edu.pl/diplomas/attachments/file/download/168064/)
+  [[www]](https://www.ap.uj.edu.pl/diplomas/166879/)
+- Piotr Bartman 2020 (MSc in Computer Science, Jagiellonian University)    
   "_PySDM v1.0: Pythonic particle-based cloud microphysics package_"    
   [[pdf]](https://www.ap.uj.edu.pl/diplomas/attachments/file/download/125485/)
   [[www]](https://www.ap.uj.edu.pl/diplomas/141204/)
