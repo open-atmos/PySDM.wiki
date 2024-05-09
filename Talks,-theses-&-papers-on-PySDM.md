@@ -34,6 +34,9 @@
   [[www]](https://arxiv.org/abs/2101.06318)
 
 ## Talks:
+- Sylwester Arabas 2022 (Seminar at the School of Marine and Atmospheric Sciences, Stony Brook University, NY)   
+  "_PySDM: a novel Pythonic tool for modelling cloud microphysics_"   
+  [[pdf]](https://slayoo.github.io/talks/talk-20220607-stonybrook.pdf)
 - Piotr Bartman & Sylwester Arabas 2021 (Jun 17, virtual, International Conference on Computational Science)   
   "_On the design of Monte-Carlo particle coagulation solver interface: a CPU/GPU Super-Droplet Method case study with PySDM_"   
   [[pdf]](files/PySDM_ICCS.pdf "PySDM Presentation PDF")
