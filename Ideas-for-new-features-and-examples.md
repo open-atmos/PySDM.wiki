@@ -109,12 +109,10 @@ Some of the ideas listed below are good candidates for individual or team projec
 - more controls in kinematic 2D GUI: spin-up, random seed, terminal velocity choice, kernel choice, backend choice, aerosol spectrum parameters, parallelisation controls, products, initialisation controls (constant multiplicity, ...)
 
 ### New CI features (most also applies to PyMPDATA):
-- pypi deployment (using twine)
-- Apple M1 runs
 - pytest-parallel: https://pypi.org/project/pytest-parallel/
 - GPU-enabled runs: https://github.com/jfpanisset/cloud_gpu_build_agent
 - parallel=False run on Github Actions
-- pylint & mypy within CI script
+- mypy within CI script
 - use pytest-check-links on GA for checking links in README and notebooks: https://github.com/jupyterlab/pytest-check-links
 - assertions for execution times (e.g. for testing numba version bumps)
 
